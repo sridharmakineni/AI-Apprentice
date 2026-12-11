@@ -71,9 +71,10 @@ interpreter as part of the build — if one stops being true, the build fails. W
 number is likely to move, the book tells you to look it up rather than printing a figure
 that misleads you in six months.
 
-47 pages, PDF. Book I of three. Found an error, or something that has gone stale since
-publication? <hello@aiapprentice.io> — corrections go into the next edition, which you
-get free.
+47 pages, PDF — short on purpose. The four projects are where the time goes.
+
+Book I of three. Found an error, or something that has gone stale since publication?
+<hello@aiapprentice.io> — corrections go into the next edition, which you get free.
 
 **Buying the series.** *Building AI Applications* (chatbots, vector search and RAG on
 Azure) and *Agents in Production* (tool calling, MCP, LangGraph, Azure AI Foundry) are
