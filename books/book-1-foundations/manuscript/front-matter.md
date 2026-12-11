@@ -37,12 +37,6 @@ book that claims otherwise is selling something.
 Each chapter ends with review questions, and each has a project. **The projects are the
 point.** The chapters are scaffolding around them.
 
-This is worth being blunt about, because it is where most readers of most technical books
-go wrong. Everything in these four chapters is available free, in better-organized form,
-on Microsoft Learn. What is not available anywhere is the judgment that comes from having
-been wrong about this material in a specific, memorable way — from shipping a prompt that
-worked in testing and failed on real tickets, and understanding why.
-
 Read a chapter. Build its project badly. Fix it. The bugs are the lesson.
 
 ## What this book does not cover
@@ -53,20 +47,17 @@ Read a chapter. Build its project badly. Fix it. The bugs are the lesson.
   using and grounding models that already exist.
 - **Non-Microsoft stacks.** The concepts are universal; the specifics lean Azure, because
   that is where the readers of this book work.
-- **Anything about building agents.** That is Book III, and it assumes everything here.
+- **Anything about building agents.** That is *Agents in Production*, the volume after
+  next, and it assumes everything here.
 
 ## A note on accuracy
 
-Technical books rot. This one has specific defences:
-
-Every factual Python claim in chapter 2 is executed against a real interpreter as part of
-the build — if a claim stops being true, the build fails. The Azure figures in chapter 3
-come from Microsoft's own documentation rather than from memory, and are dated. Where a
-claim is contested rather than settled, it says so.
-
-Where a number is likely to move — model pricing, context window sizes, rate limits —
-the book tells you to look it up rather than printing a figure that will mislead you in
-six months.
+Technical books rot. This one has defences. Every factual Python claim in chapter 2 is
+executed against a real interpreter as part of the build, so a claim that stops being
+true fails the build. The Azure figures come from Microsoft's documentation rather than
+from memory. And where a number is likely to move — model pricing, context window sizes,
+rate limits — the book tells you to look it up rather than printing a figure that will
+mislead you in six months.
 
 ## Conventions
 
@@ -79,3 +70,26 @@ to answer correctly, and she will notice immediately if it invents something.
 
 Code, output and diagrams appear in boxes. Anything in a tinted panel is a point worth
 remembering rather than an aside.
+
+## Notices
+
+© 2026 Sridhar Makineni. All rights reserved. Licensed to the purchaser for personal
+use.
+
+**Not affiliated with Microsoft.** Microsoft, Azure, Microsoft 365, Copilot and Power
+Platform are trademarks of Microsoft Corporation. This is an independent publication,
+neither endorsed by nor connected to Microsoft.
+
+**The author's own views**, not those of any employer, past or present.
+
+**Not professional advice.** This book describes how these systems work and how they
+behave in practice. It is not legal, privacy, security or compliance advice. What data
+you may put into a hosted model is governed by your own organization's rules — read
+them first, and ask whoever owns data classification where you work. Several exercises
+ask you to use real material from your workplace: redact anything identifying a person
+before you do, and check what is permitted before it leaves your machine.
+
+**It will date.** Model names, prices, context limits and rate limits move. Where a
+figure is likely to shift, the book tells you to look it up rather than printing one.
+Every Python claim in chapter 2 is executed against a real interpreter as part of the
+build; nothing else here carries a warranty.

@@ -1,15 +1,13 @@
 # What AI Actually Is
 
-There is a meeting that happens in every organization now. A vendor is presenting. The
-slide says *AI-powered*. Someone from finance asks what that means, and the answer takes
+There is a meeting that happens in every organization now. A vendor is presenting, the
+slide says *AI-powered*, and someone from finance asks what that means. The answer takes
 ninety seconds and contains no information.
 
 Afterwards your director turns to you, because you are the technical person in the room,
-and asks the question they didn't want to ask in front of the vendor: *is that actually
-AI?*
-
-This chapter exists so you can answer that. Not with a definition recited from a
-training course, but with the kind of answer that changes what your organization buys.
+and asks what they didn't want to ask in front of the vendor: *is that actually AI?*
+This chapter exists so you can answer — not with a definition recited from a training
+course, but with the kind of answer that changes what your organization buys.
 
 ## The word means too much
 
@@ -20,13 +18,8 @@ cover letter. These things have almost nothing in common mechanically.
 
 That breadth is not a problem to be solved by finding a better definition. It is a
 permanent feature of the term, and the practical response is to stop treating "is it
-AI?" as the interesting question. It isn't. The interesting questions are narrower:
-
-- What is this system actually doing?
-- Did a person write its rules, or did it derive them from data?
-- What happens when it's wrong, and who finds out?
-
-Most of this chapter is about being able to ask those three questions precisely.
+AI?" as the interesting question. It isn't. The interesting questions are narrower, and
+this chapter closes on the five that matter.
 
 ## The nesting
 
@@ -72,10 +65,10 @@ in a subject line from an unknown sender is suspicious. It infers that from a fe
 million examples.
 
 **Deep learning** is machine learning using neural networks with many layers. The depth
-is the point: each layer builds features from the previous layer's output, so early
-layers learn simple patterns and later ones learn combinations of them. This is why deep
-learning handles messy, unstructured input — images, audio, language — where older
-techniques needed a human to engineer the features first.
+is the point: each layer builds on the previous layer's output, so early layers learn
+simple patterns and later ones learn combinations. That is why deep learning handles
+messy, unstructured input — images, audio, language — where older techniques needed a
+human to engineer the features first.
 
 **Generative AI** is deep learning that produces new content rather than a label or a
 number. The distinction from everything above it is the shape of the output, not the
@@ -89,14 +82,12 @@ thing they are worried about and the thing in front of them are at different lev
 
 ## The distinction that matters most at work
 
-Here is the one that will come up this month.
-
 > **Automation follows rules a person wrote. Machine learning derives the rules from
 > data.**
 
-A Power Automate flow that routes expense claims over $5,000 to a director is
-automation. It is useful, it is reliable, it is doing real work — and there is no
-intelligence in it anywhere. Somebody chose $5,000 and typed it into a condition.
+A Power Automate flow routing expense claims over $5,000 to a director is automation.
+It is useful, reliable, doing real work — and there is no intelligence in it anywhere.
+Somebody chose $5,000 and typed it into a condition.
 
 A system that examines two years of expense claims, learns which ones were queried by
 finance, and flags new claims resembling those is machine learning. Nobody picked the
@@ -113,78 +104,72 @@ This distinction has consequences you will care about:
 | **Auditability** | Trivial | A discipline of its own |
 | **Needs data?** | No | Yes, and a lot |
 
-Neither is better. A great deal of what gets sold as AI is automation, and much of it is
-automation that *should* be automation — if you can write the rule, writing the rule is
-cheaper, faster, auditable and doesn't drift. The failure is not using automation. The
-failure is paying for a model you didn't need, or using a rule where the real pattern is
-too complex to write down.
+Neither is better. If you can write the rule, writing the rule is cheaper, faster,
+auditable and doesn't drift. The failure is never automation itself — it is paying for a
+model you didn't need, or using a rule where the real pattern is too complex to write
+down.
 
 If you already build Power Platform solutions, you have been shipping the left-hand
-column for years. That is not a lesser skill. It means you already know something most
-people entering AI don't: that the hard part of automating a process is understanding
-the process.
+column for years. That is not a lesser skill — it means you already know what most
+people entering AI don't: the hard part of automating a process is understanding the
+process.
 
 ## What changed
 
-Machine learning has been in production since the 1990s. Your bank has used it on fraud
-for decades. So why did everything feel different from late 2022?
+Machine learning has been in production since the 1990s — your bank has used it on
+fraud for decades. So why did everything feel different from late 2022? Two shifts.
 
-Two shifts.
-
-**The output changed shape.** Classical ML mostly produced decisions: a category, a
-score, a number. Fraud or not. Churn risk 0.73. Those are valuable but narrow, and each
-model did exactly one thing. Generative models produce *content* — language, code,
-images. The output space is open-ended.
+**The output changed shape.** Classical ML produced decisions: a category, a score, a
+number. Fraud or not. Churn risk 0.73. Valuable but narrow, and each model did exactly
+one thing. Generative models produce *content*, and the output space is open-ended.
 
 **The interface changed.** Previous ML needed a data scientist to frame the problem,
-engineer features, train a model and deploy it, per task. Generative models take
-instructions in English. The barrier between having an idea and testing it collapsed
-from months to minutes.
+engineer features, train and deploy — per task. Generative models take instructions in
+English, and the gap between having an idea and testing it collapsed from months to
+minutes.
 
-That second shift is why a business analyst can now do things that required a specialist
-team in 2019, and it's the reason this book can exist at all.
+That second shift is why a business analyst can now do what required a specialist team
+in 2019, and it is why this book can exist at all.
 
 ## How a language model actually works
 
-You can build a great deal without this. But you cannot debug, cost or trust what you
-build without it, so here it is honestly.
+You can build a great deal without this, but you cannot debug, cost or trust what you
+build without it.
 
-A language model predicts the next chunk of text, given everything before it. That's it.
-That is the whole mechanism.
+A language model predicts the next chunk of text, given everything before it. That is
+the whole mechanism.
 
 Text is first broken into **tokens** — pieces roughly three-quarters the length of an
 average English word. "Understanding" might be two tokens; "the" is one; an unusual
-surname might be four. The model reads tokens and emits a probability distribution over
-every possible next token. It picks one, appends it, and repeats.
+surname might be four. The model reads tokens, emits a probability distribution over
+every possible next token, picks one, appends it, and repeats.
 
 Everything that looks like reasoning emerges from that loop, scaled to a vast number of
 parameters trained on a vast amount of text. When a model produces a correct, structured
 argument, it is not retrieving an argument. It is producing the sequence of tokens that
 a correct argument would most plausibly consist of.
 
-This is not a reason to be dismissive — the results are genuinely remarkable, and
-"merely predicting tokens" undersells what emerges at scale. But it explains the
-failures precisely, and the failures are what you are paid to anticipate.
+That is not dismissive — what emerges at scale is genuinely remarkable. But it explains
+the failures precisely, and the failures are what you are paid to anticipate.
 
 ## Why it makes things up
 
-A model asked about a benefit policy that does not exist will often produce one. Fluent,
-plausible, specific, and wrong. This is **hallucination**, and the single most useful
+A model asked about a benefit policy that does not exist will often produce one.
+Fluent, plausible, specific, and wrong. This is **hallucination**, and the most useful
 thing to understand about it is that it is not a defect.
 
-The model is optimizing for plausible continuation. It is not, at any point, consulting
-a store of verified facts and reporting what it finds. Fluency and factuality are
-different objectives, and the model was trained on the first one.
+The model optimizes for plausible continuation. It is not, at any point, consulting a
+store of verified facts. Fluency and factuality are different objectives, and the model
+was trained on the first.
 
-So when the model invents a policy, it is working exactly as designed. There is no bug
-to fix, no patch coming, no version that eliminates it. There are only techniques for
+So when it invents a policy, it is working exactly as designed. There is no bug to fix,
+no patch coming, no version that eliminates it. There are only techniques for
 *grounding* the model — giving it the real documents at the moment of asking, and
 requiring it to cite them. That is what retrieval-augmented generation is for, and it is
-Chapter 8 of this series.
+most of *Building AI Applications*.
 
-Say this plainly to stakeholders. The instinct is to soften it, and softening it sets up
-the much worse conversation that happens six months later, after someone has acted on a
-confident invention.
+Say this plainly to stakeholders. Softening it sets up the much worse conversation six
+months later, after someone has acted on a confident invention.
 
 ## What it's good at, and what it isn't
 
@@ -205,12 +190,10 @@ confident invention.
 - Reasoning about events after its training cutoff
 
 Notice the shape. Generative models are strong where the input is messy and the output
-tolerates variation, and weak where the input is clean and the output must be exact.
-That is almost precisely the inverse of a database, which is why the two are
-complementary and why most good AI systems are a model *plus* deterministic code rather
-than a model alone.
-
-The practical rule, which will save you from most bad architectures:
+tolerates variation, weak where the input is clean and the output must be exact — almost
+precisely the inverse of a database. That is why most good AI systems are a model *plus*
+deterministic code rather than a model alone, and it gives you the rule that will save
+you from most bad architectures:
 
 > Use the model to decide **what** to compute. Use code to compute it.
 
@@ -273,28 +256,25 @@ A chatbot answers and stops. An agent answers, notices it needs the current proj
 status, calls an API, reads the response, finds the sponsor's email address, drafts a
 summary, and sends it.
 
-The word is slippery because it is applied to everything from a single function call to
-genuinely autonomous multi-step systems, and the risk profile across that range is
-enormous. The question worth asking is never "is it an agent?" but:
+The word is applied to everything from a single function call to genuinely autonomous
+multi-step systems, and the risk profile across that range is enormous. So the question
+worth asking is never "is it an agent?" but:
 
 - **What can it actually do?** Which tools, with which permissions?
 - **What happens when it's wrong?** Draft an email, or send one?
 - **Where is the human?** Approving each action, or reviewing afterwards, or nowhere?
 
 An agent that can only read is a convenience. An agent that can write to production
-systems is an entirely different proposition, and the distinction deserves more
-attention than it usually gets. Book III of this series is about building these
-properly.
+systems is an entirely different proposition. *Agents in Production* is about building
+these properly.
 
 ## Training, inference, and the question everyone gets wrong
 
 Two phases, constantly conflated, and the conflation produces badly wrong decisions.
 
 **Training** builds the model. It happens once, costs an enormous amount, and ends with
-a fixed set of weights.
-
-**Inference** is using the finished model. It happens every time anyone sends a prompt.
-It is cheap individually and expensive in aggregate.
+a fixed set of weights. **Inference** is using the finished model — every time anyone
+sends a prompt. Cheap individually, expensive in aggregate.
 
 Which brings us to the objection you will hear within a week of proposing anything:
 *"everything we type gets used to train it."*
@@ -304,43 +284,43 @@ Sending a prompt does not teach the model anything; weights are frozen. Your dat
 "leak into other people's answers" through the mechanism people imagine.
 
 But whether your prompts are *retained, logged, reviewed by humans or used in some
-future training run* is a completely separate question — one of contract, configuration
-and vendor policy, not of how transformers work. It varies enormously between a
-consumer chat product and an enterprise deployment under your own tenancy.
+future training run* is a separate question entirely — contract, configuration and
+vendor policy, not how transformers work. It varies enormously between a consumer chat
+product and an enterprise deployment under your own tenancy.
 
-So the colleague's instinct is right and their reasoning is wrong, which is the most
-awkward kind of disagreement to resolve. The answer is not "don't worry about it." It is
-"that specific fear is unfounded, and here is the real question we need answered before
-we approve this tool" — then go and read the data handling terms for the specific
-deployment you are proposing, under your organization's own classification rules.
+So the instinct is right and the reasoning is wrong, which is the most awkward kind of
+disagreement to resolve. The answer is not "don't worry about it" but "that specific
+fear is unfounded, and here is the real question we need answered" — then go and read
+the data handling terms for the deployment you are proposing, under your organization's
+own classification rules.
 
 ## Where the Microsoft pieces fit
 
-If you work in a Microsoft shop, you have by now been shown four or five products with
-overlapping names and no clear explanation of how they relate. Here is the map, because
-every later chapter assumes it.
+If you work in a Microsoft shop you have been shown four or five products with
+overlapping names and no explanation of how they relate. Here is the map, because every
+later chapter assumes it.
 
-**Microsoft 365 Copilot** is a finished product. It sits inside Word, Outlook, Teams and
-Excel, grounded in your organization's own tenant content through Microsoft Graph. You
-configure it; you don't build it. Its value and its limits both come from that grounding
-— it knows about your documents and nothing about your line-of-business database.
+**Microsoft 365 Copilot** is a finished product, sitting inside Word, Outlook, Teams and
+Excel, grounded in your tenant content through Microsoft Graph. You configure it; you
+don't build it. Its value and its limits both come from that grounding — it knows your
+documents and nothing about your line-of-business database.
 
-**Copilot Studio** is the low-code layer for building your own conversational agents. If
-your background is Power Platform, this is the nearest thing to familiar ground, and it
-is a legitimate production choice for a well-scoped internal assistant. Its ceiling is
-real but higher than most developers assume.
+**Copilot Studio** is the low-code layer for building conversational agents. If your
+background is Power Platform this is the nearest thing to familiar ground, and it is a
+legitimate production choice for a well-scoped internal assistant. Its ceiling is higher
+than most developers assume.
 
 **Azure AI Foundry** is the developer platform: model catalogue, deployments,
-evaluation, agent hosting, content safety. This is where you go when you are building
-rather than configuring, and it is the subject of Book III.
+evaluation, agent hosting, content safety. Where you go when you are building rather
+than configuring, and the subject of *Agents in Production*.
 
 **Azure OpenAI** is the model endpoint itself, now reached through Foundry. When you
 write code that calls a model, this is usually what you're calling.
 
-**AI Builder** is the Power Platform's own in-house ML — form processing, prediction,
-object detection — aimed at makers rather than engineers.
+**AI Builder** is the Power Platform's own ML — form processing, prediction, object
+detection — aimed at makers rather than engineers.
 
-The useful way to hold these is as a ladder of control versus effort:
+Hold them as a ladder of control versus effort:
 
 | Layer | You supply | Control | Effort |
 |---|---|---|---|
@@ -351,17 +331,16 @@ The useful way to hold these is as a ladder of control versus effort:
 
 Most organizations overshoot. They reach for the bottom row because it sounds serious,
 then spend four months rebuilding something the third row would have done in two weeks.
-The discipline worth developing early is reaching for the *highest* row that actually
-satisfies the requirement, and being able to explain why the rows above it don't.
-
-You will learn the bottom row in this series, because that is where the engineering
-careers are. But knowing when not to use it is the part that makes you useful.
+Reach for the *highest* row that satisfies the requirement, and be able to explain why
+the rows above it don't. You will learn the bottom row in this series, because that is
+where the engineering careers are — but knowing when not to use it is the part that
+makes you useful.
 
 ## Five questions for the next vendor meeting
 
 Everything above compresses into this. When someone says AI-powered:
 
-1. **Is it learning from data, or following rules someone wrote?** Both are fine. Only
+1. **Is it learning from data, or following rules someone wrote?** Both are fine; only
    one justifies the price difference.
 2. **Where do the answers come from?** A model's training data, or your documents
    retrieved at query time? Only the second can be verified.
@@ -370,14 +349,14 @@ Everything above compresses into this. When someone says AI-powered:
 4. **What can it do on its own?** Read, or write? To which systems?
 5. **Where does our data go, under what terms, and for how long?**
 
-Any vendor who can answer these five clearly is worth continuing with. Any vendor who
-deflects to capability demos has told you something useful.
+A vendor who answers these five clearly is worth continuing with. One who deflects to
+capability demos has told you something useful.
 
 ## Where this leaves you
 
-You now have the vocabulary that the rest of this book assumes. More usefully, you have
-a way of interrogating claims that doesn't depend on knowing the implementation — which
-is exactly the position you're in during most real conversations.
+You now have the vocabulary the rest of this book assumes, and — more usefully — a way
+of interrogating claims that doesn't depend on knowing the implementation, which is
+exactly the position you're in during most real conversations.
 
 The next chapter puts that vocabulary to work in Python, because from here on the way to
 understand these systems is to build small ones badly and watch what happens.
@@ -385,19 +364,13 @@ understand these systems is to build small ones badly and watch what happens.
 ## Build this: the "What is AI?" deck
 
 **Ten slides, for a room of colleagues in your own organization.** IT staff, business
-analysts, a couple of managers. Not stupid, not technical, and several of them have been
-told by a vendor this year that something is "AI-powered" and privately suspect it isn't.
+analysts, a couple of managers — not stupid, not technical, and several of whom have
+been told by a vendor this year that something is "AI-powered" and privately suspect it
+isn't. Your job is not to impress them but to leave them able to ask better questions.
 
-Your job is not to impress them. It is to leave them able to ask better questions.
-
-### Why a deck and not an essay
-
-Because you cannot hide in slides. An essay lets you write four paragraphs that sound
-informed around a concept you only half-grasp. Ten slides force you to compress each idea
-to its load-bearing sentence, and compression is where you find out what you actually
-know.
-
-You will also do exactly this at work within six months.
+Slides rather than an essay because you cannot hide in slides. An essay lets you write
+four paragraphs around a concept you only half-grasp; ten slides force each idea down to
+its load-bearing sentence, and that compression is where you find out what you know.
 
 ### The slides
 
@@ -427,10 +400,8 @@ would actually ask, having read it.
 
 Every claim should survive someone asking *how do you know that?*
 
-### If you want to push further
-
-Present it to one actual human being. The questions they ask will show you which slides
-are weak far faster than re-reading them will.
+Then present it to one actual human being. The questions they ask will show you which
+slides are weak far faster than re-reading them will.
 
 ---
 
