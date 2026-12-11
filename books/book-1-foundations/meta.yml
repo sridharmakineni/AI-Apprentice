@@ -6,7 +6,7 @@ series: AI Apprentice
 weeks: [1, 2, 3, 4]
 price_usd: 21.50          # list
 launch_price_usd: 15      # LAUNCH code, $6.50 off, expires 2027-01-01
-launch_ends: 2027-01-01
+launch_ends: 2027-01-01   # 00:00 PST, so 31 Dec is the last usable day
 status: ready-to-publish
 leanpub_slug: ai-apprentice-foundations
 site: https://aiapprentice.io

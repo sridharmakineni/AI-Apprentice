@@ -80,7 +80,8 @@ and the HTTPS certificate the domain currently lacks — one nameserver move at 
 covers all three. Until the page is live, aiapprentice.io 302s to the Gumroad product.
 
 The price appears in `site/index.html` in one place, marked with a comment. It has to
-change on 1 January 2027 along with the Gumroad `LAUNCH` code.
+change on 1 January 2027 along with the Gumroad `LAUNCH` code, which expires at
+00:00 that day — so 31 December is the last day it works.
 
 Listing copy and the pre-publish checklist live in
 [books/book-1-foundations/listing.md](books/book-1-foundations/listing.md). The cover is
