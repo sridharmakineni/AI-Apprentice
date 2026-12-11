@@ -21,7 +21,7 @@ days or fifteen; nothing downstream cares.
 
 | Book | Weeks | Title | Price |
 |---|---|---|---|
-| I | 1–4 | Foundations — LLMs, Prompts, and Python for Microsoft Developers | $21.50 ($9 to 1 Jan) |
+| I | 1–4 | Foundations — LLMs, Prompts, and Python for Microsoft Developers | $21.50 ($15 to 1 Jan) |
 | II | 5–8 | Building AI Applications — Chatbots, Vector Search, and RAG on Azure | $29 |
 | III | 9–16 | Agents in Production — Tool Calling, MCP, LangGraph, and Azure AI Foundry | $39 |
 

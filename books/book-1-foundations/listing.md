@@ -94,16 +94,25 @@ subscription, nothing to cancel, and nothing charged until a book exists.
 | | |
 |---|---|
 | List price | **$21.50 USD** |
-| Launch price | **$9.00 USD** |
-| Discount code | `LAUNCH` — 58% off |
+| Launch price | **$15.00 USD** |
+| Discount code | `LAUNCH` — **$6.50 off**, not 30% |
 | Runs until | **1 January 2027** |
 
-Set the product price to $21.50 and create an offer code for the $9. Gumroad offer
-codes take a percentage or a fixed amount, an expiry date, and an optional cap on uses —
-set the expiry rather than relying on remembering.
+Use a **fixed $6.50 amount, not a percentage**: 30% of $21.50 is $15.05, and a price
+ending in 05 looks like an accident. Set the expiry inside Gumroad rather than relying
+on remembering it.
 
-**The price has to actually rise on 1 January.** Buyers can see the strikethrough, and a
-58% discount that never ends is a fake one. Diarize it.
+Quote the price as **$15 USD** in any promotion. Buyers outside the US
+see their own currency on the product page, so a Canadian reader sees roughly $21 CAD;
+naming the currency avoids an argument at checkout.
+
+**$15 rather than $9**, decided 11 Dec 2026. It nets $12.27 against $7.04 after fees, so
+$9 would need 74% more buyers to raise the same money — which a $6 difference does not
+deliver for a niche professional book. It also makes the discount 30% rather than 58%,
+which is a launch promotion rather than a fiction, and leaves a ladder of $15 → $29 →
+$39 instead of a 3.2× jump into Book II.
+
+**The price still has to actually rise on 1 January.**
 
 ## The series question
 
