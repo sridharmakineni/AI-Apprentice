@@ -89,6 +89,9 @@ them first, and ask whoever owns data classification where you work. Several exe
 ask you to use real material from your workplace: redact anything identifying a person
 before you do, and check what is permitted before it leaves your machine.
 
+**Corrections.** Errors, broken links and anything that has gone stale:
+<hello@aiapprentice.io>. The next edition is better because of them.
+
 **It will date.** Model names, prices, context limits and rate limits move. Where a
 figure is likely to shift, the book tells you to look it up rather than printing one.
 Every Python claim in chapter 2 is executed against a real interpreter as part of the

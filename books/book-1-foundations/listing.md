@@ -55,7 +55,9 @@ interpreter as part of the build — if one stops being true, the build fails. W
 number is likely to move, the book tells you to look it up rather than printing a figure
 that misleads you in six months.
 
-47 pages, PDF. Book I of three.
+47 pages, PDF. Book I of three. Found an error, or something that has gone stale since
+publication? <hello@aiapprentice.io> — corrections go into the next edition, which you
+get free.
 
 **Buying the series.** *Building AI Applications* (chatbots, vector search and RAG on
 Azure) and *Agents in Production* (tool calling, MCP, LangGraph, Azure AI Foundry) are
@@ -111,6 +113,10 @@ everything below is checked at the same time.
 
 Only you can do these; none of them are in the repo.
 
+0. **The mail forward must be live first.** `<hello@aiapprentice.io>` is printed in the
+   book's Notices page and in the description below. A PDF is permanent — once it is in
+   someone's hands that address cannot be corrected. Verify it receives before you
+   publish anything.
 1. **Create the product.** Name, summary line and description from this file.
 2. **Upload** `build/AI-Apprentice-Foundations.pdf` and `build/cover-book-1.png`.
 3. **Set the price to $21.50.**
