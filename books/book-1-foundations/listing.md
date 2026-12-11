@@ -93,11 +93,34 @@ promises them a discount code rather than a delivery date.
 Revisit when *Building AI Applications* is actually finished — a $69 three-book bundle
 is a good offer once all three exist.
 
-## Before publishing
+## Build state — verified 11 Dec 2026
 
-- [ ] Rebuild: `bash tools/build_book.sh book-1-foundations`
-- [ ] Render cover: `typst compile --format png --ppi 254 tools/cover.typ build/cover-book-1.png`
-- [ ] Confirm page 1 does not say "Draft for review"
-- [ ] Check the PDF properties read *AI Apprentice: Foundations* / *Sridhar Makineni*
-- [ ] Read the Notices section once more
-- [ ] Set a reminder for 1 Jan 2027 to retire the `LAUNCH` code
+Re-run `bash tools/build_book.sh book-1-foundations` after any manuscript change;
+everything below is checked at the same time.
+
+- [x] Builds clean from a clean tree — 47 pages
+- [x] Cover renders 1600 x 2560, ratio 1.60
+- [x] Page 1 reads "Book I of three · First edition", no draft marker anywhere
+- [x] PDF properties: *AI Apprentice: Foundations* / *Sridhar Makineni*
+- [x] Notices section present, printed page 3
+- [x] 14/14 Python claims verified
+- [x] markdownlint and cspell clean; content checks green
+- [x] Leanpub mirror is private
+
+## Left to do — Gumroad
+
+Only you can do these; none of them are in the repo.
+
+1. **Create the product.** Name, summary line and description from this file.
+2. **Upload** `build/AI-Apprentice-Foundations.pdf` and `build/cover-book-1.png`.
+3. **Set the price to $21.50.**
+4. **Create the `LAUNCH` offer code** at 58% off, and set its expiry to
+   **1 January 2027 inside Gumroad** — not in a calendar reminder. The discount has to
+   stop by itself.
+5. **Turn on buyer-email stamping** if you want it; it deters casual sharing far more than
+   the copyright notice does.
+6. **Publish.**
+
+Afterwards: the price genuinely becomes $21.50 on 1 January. Book I buyers are the
+launch list for *Building AI Applications* — that is what the description promises them,
+and the reason Gumroad was chosen over Leanpub.
