@@ -53,6 +53,12 @@ $endfor$
 $if(title)$
   title: [$title$],
 $endif$
+$if(pdftitle)$
+  pdftitle: "$pdftitle$",
+$endif$
+$if(pdfauthor)$
+  pdfauthor: "$pdfauthor$",
+$endif$
 $if(subtitle)$
   subtitle: [$subtitle$],
 $endif$

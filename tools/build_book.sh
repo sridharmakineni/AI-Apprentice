@@ -86,6 +86,8 @@ echo "  -> PDF"
   -V title="$TITLE" \
   -V subtitle="$SUBTITLE" \
   -V author="Sridhar Makineni" \
+  -V pdftitle="AI Apprentice: $TITLE" \
+  -V pdfauthor="Sridhar Makineni" \
   -V date="$(date +'%B %Y')" \
   -o "$OUT/$SLUG.pdf"
 
@@ -98,5 +100,10 @@ echo "  -> DOCX"
   --toc --toc-depth=2 \
   -o "$OUT/$SLUG.docx"
 
+# What a buyer downloads. "book-1-foundations.pdf" reads like a repo slug
+# in someone's Downloads folder a year later; this is the one to upload.
+RELEASE="$(echo "AI Apprentice: $TITLE" | sed 's/: / /; s/ /-/g')"
+cp "$OUT/$SLUG.pdf" "$OUT/$RELEASE.pdf"
+
 echo
-ls -lh "$OUT/$SLUG.pdf" "$OUT/$SLUG.docx" | awk '{printf "  %-46s %s\n", $9, $5}'
+ls -lh "$OUT/$SLUG.pdf" "$OUT/$SLUG.docx" "$OUT/$RELEASE.pdf" | awk '{printf "  %-46s %s\n", $9, $5}'

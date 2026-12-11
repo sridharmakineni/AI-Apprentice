@@ -5,7 +5,8 @@ other way round.
 
 - **Product name:** AI Apprentice: Foundations
 - **Cover:** `build/cover-book-1.png` (1600 × 2560)
-- **File:** `build/book-1-foundations.pdf` (47 pages)
+- **File to upload:** `build/AI-Apprentice-Foundations.pdf` (47 pages) — not
+  `book-1-foundations.pdf`, which is the internal build name
 - **URL slug:** `ai-apprentice-foundations`
 
 ---
@@ -97,5 +98,6 @@ is a good offer once all three exist.
 - [ ] Rebuild: `bash tools/build_book.sh book-1-foundations`
 - [ ] Render cover: `typst compile --format png --ppi 254 tools/cover.typ build/cover-book-1.png`
 - [ ] Confirm page 1 does not say "Draft for review"
+- [ ] Check the PDF properties read *AI Apprentice: Foundations* / *Sridhar Makineni*
 - [ ] Read the Notices section once more
 - [ ] Set a reminder for 1 Jan 2027 to retire the `LAUNCH` code

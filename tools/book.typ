@@ -26,7 +26,13 @@
   let date = o.at("date", default: none)
   // pandoc does not forward its --toc flag to conf; the Contents page below is ours.
 
-  set document(title: if type(title) == str { title } else { "AI Apprentice" })
+  // What a PDF reader shows in its title bar, and what Calibre, Apple Books
+  // and Adobe index on. Pandoc hands `title` over as content, so it can never
+  // be a string -- these two come through the template unbracketed instead.
+  set document(
+    title: o.at("pdftitle", default: "AI Apprentice"),
+    author: o.at("pdfauthor", default: ""),
+  )
 
   set page(
     paper: "us-letter",
