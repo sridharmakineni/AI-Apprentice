@@ -1,0 +1,101 @@
+# Gumroad listing — Book I
+
+Source of truth for the storefront copy. Edit here, paste into Gumroad — not the
+other way round.
+
+- **Product name:** AI Apprentice: Foundations
+- **Cover:** `build/cover-book-1.png` (1600 × 2560)
+- **File:** `build/book-1-foundations.pdf` (47 pages)
+- **URL slug:** `ai-apprentice-foundations`
+
+---
+
+## Summary line
+
+LLMs, prompts, and Python for Microsoft developers — the four chapters that make the
+rest of AI make sense.
+
+## Description
+
+You work in IT. You build Power Platform solutions, administer Microsoft 365, write
+PowerShell, or manage the people who do. A vendor told you something was "AI-powered"
+this year and you privately suspect it wasn't — and you'd like to be able to tell.
+
+This is four chapters and four projects for exactly that. No calculus, no training
+models, no pretending four chapters can make you an AI engineer.
+
+**By the end you can:**
+
+- Tell whether a system is learning from data or following rules someone wrote, and
+  explain the difference to a director
+- Read any AI code sample and know what it does
+- Estimate what an AI feature costs to run for a year, from real numbers
+- Choose a model and a temperature for a task, and defend both
+- Write a prompt that produces output your code can parse
+- Tell whether a prompt actually works — rarer than it sounds, and the most valuable
+  skill in the book
+
+**The four chapters:**
+
+1. **What AI Actually Is** — the nesting from AI down to LLMs, why hallucination can't
+   be patched out, and five questions for your next vendor meeting
+2. **Python for AI** — the fifteen percent of the language every SDK assumes you know
+3. **Inside the Model** — tokens, context windows, temperature, embeddings: what you're
+   billed for and what constrains your design
+4. **Prompt Engineering** — specification writing, structured output, prompt injection,
+   and how to tell a working prompt from a lucky one
+
+**Four projects.** A deck for your colleagues, a directory search in Python, a token
+audit of a real system at your workplace, and a prompt library with twenty evaluated
+test cases. The chapters are scaffolding around them.
+
+**On accuracy.** Every factual Python claim in chapter 2 is executed against a real
+interpreter as part of the build — if one stops being true, the build fails. Where a
+number is likely to move, the book tells you to look it up rather than printing a figure
+that misleads you in six months.
+
+47 pages, PDF. Book I of three.
+
+**Buying the series.** *Building AI Applications* (chatbots, vector search and RAG on
+Azure) and *Agents in Production* (tool calling, MCP, LangGraph, Azure AI Foundry) are
+written next. Buy this one and you'll get a discount code for each as it ships — no
+subscription, nothing to cancel, and nothing charged until a book exists.
+
+---
+
+## Pricing
+
+| | |
+|---|---|
+| List price | **$21.50 USD** |
+| Launch price | **$9.00 USD** |
+| Discount code | `LAUNCH` — 58% off |
+| Runs until | **1 January 2027** |
+
+Set the product price to $21.50 and create an offer code for the $9. Gumroad offer
+codes take a percentage or a fixed amount, an expiry date, and an optional cap on uses —
+set the expiry rather than relying on remembering.
+
+**The price has to actually rise on 1 January.** Buyers can see the strikethrough, and a
+58% discount that never ends is a fake one. Diarize it.
+
+## The series question
+
+Books II and III are outlined, not written. **Do not sell a bundle or a pre-order for
+them** — taking $69 today for two books that don't exist turns a writing schedule into a
+debt, and Gumroad refunds come out of your balance.
+
+The mechanism is already in place: Gumroad hands over buyer emails, which is why it was
+chosen over Leanpub. Book I buyers become the launch list, and the description above
+promises them a discount code rather than a delivery date.
+
+Revisit when *Building AI Applications* is actually finished — a $69 three-book bundle
+is a good offer once all three exist.
+
+## Before publishing
+
+- [ ] Rebuild: `bash tools/build_book.sh book-1-foundations`
+- [ ] Render cover: `typst compile --format png --ppi 254 tools/cover.typ build/cover-book-1.png`
+- [ ] Confirm page 1 does not say "Draft for review"
+- [ ] Read the Notices section once more
+- [ ] Set a reminder for 1 Jan 2027 to retire the `LAUNCH` code

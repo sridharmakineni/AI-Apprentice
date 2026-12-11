@@ -4,8 +4,10 @@ title: "AI Apprentice: Foundations"
 subtitle: "LLMs, Prompts, and Python for Microsoft Developers"
 series: AI Apprentice
 weeks: [1, 2, 3, 4]
-price_usd: 9
-status: drafting
+price_usd: 21.50          # list
+launch_price_usd: 9       # LAUNCH code, expires 2027-01-01
+launch_ends: 2027-01-01
+status: ready-to-publish
 leanpub_slug: ai-apprentice-foundations
 site: https://aiapprentice.io
 leanpub_repo: sridharmakineni/ai-apprentice-foundations

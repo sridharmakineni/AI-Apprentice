@@ -6,7 +6,7 @@
 //
 //   Body      Constantia / Georgia  -- serif, for sustained reading
 //   Headings  Segoe UI Semibold     -- sans, so structure is visible at a glance
-//   Code      Cascadia Mono         -- boxed, tinted, never breaking mid-block
+//   Code      Consolas              -- boxed, tinted, never breaking mid-block
 
 #let accent = rgb("#F0B323")      // Book I. II teal, III magenta.
 #let ink = rgb("#26292B")         // full-bleed panels
@@ -236,7 +236,7 @@
         #linebreak()
       ]
       #text(size: 9pt, fill: rgb("#8A939C"), font: ("Segoe UI", "Calibri"))[
-        Book I of three · Draft for review
+        Book I of three · First edition
       ]
     ]
   ]
