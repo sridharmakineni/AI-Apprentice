@@ -57,8 +57,11 @@ and the draft publish PR.
 
 **Gumroad, for Book I.** Decided December 2026. It takes ~10% and hands over buyer
 emails, which is the point when Book I exists to funnel readers toward II and III.
-Leanpub's Git writing mode needs a Pro membership (~$216/year), so the sync below stays
-dormant until that is worth paying for. A storefront on aiapprentice.io is the likely
+Leanpub's Git writing mode needs a Pro membership (~$216/year), which is not paid for —
+but the sync below is **live**, not dormant: `LEANPUB_SYNC_TOKEN` is set, so every push
+to main that touches a manuscript mirrors it. The Book I mirror is private; keep it that
+way while the book is being sold, and add `leanpub` as a collaborator rather than making
+it public. A storefront on aiapprentice.io is the likely
 next step once there is more than one book to sell.
 
 Listing copy and the pre-publish checklist live in
@@ -88,7 +91,9 @@ One-time setup per book:
 4. Save it in this repo as the `LEANPUB_SYNC_TOKEN` secret
 5. In Leanpub, create the book in **Git/GitHub writing mode** pointed at the thin repo
 
-Until the secret exists the workflow skips with a note instead of failing.
+Until the secret exists the workflow skips with a note instead of failing. **The secret
+exists.** The thin repo for Book I is private and must stay private while the book is
+paid-for — a public mirror gives the whole manuscript away in Markdown.
 
 ## Status
 
