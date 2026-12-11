@@ -125,7 +125,17 @@ Only you can do these; none of them are in the repo.
    stop by itself.
 5. **Turn on buyer-email stamping** if you want it; it deters casual sharing far more than
    the copyright notice does.
-6. **Publish.**
+6. **Publish**, and copy the product URL.
+7. **Point the domain at it.** The cover prints `aiapprentice.io`, and that address is
+   currently broken over HTTPS — a browser typing it gets a connection failure, not a
+   parking page. In Porkbun, set URL forwarding for both `aiapprentice.io` and
+   `www.aiapprentice.io` to the product URL, with SSL enabled.
+
+   **Use a temporary (302) forward, not permanent (301).** This is a stopgap until the
+   real landing page exists. Browsers cache a 301 aggressively and will keep sending
+   people to Gumroad long after the page is live, including for visitors you can never
+   contact to tell them to clear it.
+8. **Test `https://aiapprentice.io`** from a browser that has never visited it.
 
 Afterwards: the price genuinely becomes $21.50 on 1 January. Book I buyers are the
 launch list for *Building AI Applications* — that is what the description promises them,
