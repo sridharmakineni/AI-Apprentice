@@ -14,8 +14,14 @@ other way round.
   asks for horizontal images of at least 1280 × 720, so the book cover is the wrong
   shape for it — it would float in the middle of a wide frame. Built by
   `tools/banner.typ`.
-- **Thumbnail slot:** `build/cover-book-1.png` (1600 × 2560) — the book cover itself.
-  Check how Gumroad crops it; if it squares it off, the title must survive the crop.
+- **Thumbnail slot:** `build/thumb-book-1.png` (1200 × 1200). Gumroad states square and
+  at least 600 × 600 for the Library, Discover and Profile pages. Neither other asset
+  survives a square crop — the cover loses its top and bottom, the banner loses both
+  ends of the title. Built by `tools/thumb.typ`, with a shortened descriptor because
+  detail becomes noise at Discover size.
+- **The book cover** `build/cover-book-1.png` (1600 × 2560) is the one printed inside
+  the PDF. It has no Gumroad slot of its own; upload it as a second image in the cover
+  carousel if you want shoppers to see the actual cover.
 - **File to upload:** `build/AI-Apprentice-Foundations.pdf` (47 pages) — not
   `book-1-foundations.pdf`, which is the internal build name
 - **URL slug:** `ai-apprentice-foundations`
