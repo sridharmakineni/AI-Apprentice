@@ -38,6 +38,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r tools/requirements.txt
+      - name: verify the book's Python claims
+        run: python tools/verify_claims.py
       - name: gate status
         run: python tools/gate_check.py || true
       - name: manuscript size
