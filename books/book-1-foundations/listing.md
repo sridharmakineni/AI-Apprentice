@@ -3,7 +3,13 @@
 Source of truth for the storefront copy. Edit here, paste into Gumroad — not the
 other way round.
 
-- **Product name:** AI Apprentice: Foundations
+- **Product type:** E-book
+- **Product name:** AI Apprentice: Foundations — LLMs, Prompts, and Python for
+  Microsoft Developers
+
+  The full title, not the short one. This field is the page title and the first thing a
+  stranger reads; "Foundations" alone says nothing about who the book is for. It also
+  matches the PDF's internal metadata and the cover.
 - **Cover:** `build/cover-book-1.png` (1600 × 2560)
 - **File to upload:** `build/AI-Apprentice-Foundations.pdf` (47 pages) — not
   `book-1-foundations.pdf`, which is the internal build name
