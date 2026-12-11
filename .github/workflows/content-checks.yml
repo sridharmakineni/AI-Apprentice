@@ -27,7 +27,9 @@ jobs:
       - name: link rot
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --no-progress --max-retries 2 --accept 200,206,429 --exclude-mail './**/*.md'
+          # lychee skips mailto links unless --include-mail is passed, so the
+          # book's contact address needs no flag of its own.
+          args: --no-progress --max-retries 2 --accept 200,206,429 './**/*.md'
           fail: true
 
   wordcount:
