@@ -10,7 +10,12 @@ other way round.
   The full title, not the short one. This field is the page title and the first thing a
   stranger reads; "Foundations" alone says nothing about who the book is for. It also
   matches the PDF's internal metadata and the cover.
-- **Cover:** `build/cover-book-1.png` (1600 × 2560)
+- **Cover slot:** `build/banner-book-1.png` (1920 × 1080). Gumroad's cover carousel
+  asks for horizontal images of at least 1280 × 720, so the book cover is the wrong
+  shape for it — it would float in the middle of a wide frame. Built by
+  `tools/banner.typ`.
+- **Thumbnail slot:** `build/cover-book-1.png` (1600 × 2560) — the book cover itself.
+  Check how Gumroad crops it; if it squares it off, the title must survive the crop.
 - **File to upload:** `build/AI-Apprentice-Foundations.pdf` (47 pages) — not
   `book-1-foundations.pdf`, which is the internal build name
 - **URL slug:** `ai-apprentice-foundations`
@@ -23,6 +28,11 @@ LLMs, prompts, and Python for Microsoft developers — the four chapters that ma
 rest of AI make sense.
 
 ## Description
+
+Gumroad's description field is rich text, not Markdown — pasting the source below gives
+literal asterisks and dashes. Run `python tools/listing_html.py`, open
+`build/listing-description.html` in a browser, select below the rule and copy. The
+formatting carries across.
 
 You work in IT. You build Power Platform solutions, administer Microsoft 365, write
 PowerShell, or manage the people who do. A vendor told you something was "AI-powered"
