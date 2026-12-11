@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Apprentice — Foundations</title>
+<meta name="description" content="LLMs, prompts, and Python for Microsoft developers. Four chapters and four projects for IT people who need to understand AI properly.">
+
+<meta property="og:title" content="AI Apprentice: Foundations">
+<meta property="og:description" content="LLMs, prompts, and Python for Microsoft developers. Four chapters, four projects, no calculus.">
+<meta property="og:type" content="book">
+<meta property="og:url" content="https://aiapprentice.io/">
+<meta property="og:image" content="https://aiapprentice.io/banner.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- The series device: the amber full stop after the title. Inline so there is
+     no extra request and no file to lose. -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2326292B'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23F0B323'/%3E%3C/svg%3E">
+
+<style>
+/* ---- tokens -------------------------------------------------------------
+   Same ink, amber and type as the book, so the page and the PDF read as one
+   product. Changing these changes the whole page.                          */
+:root{
+  --ink:#26292B; --ink-2:#32373A; --ink-3:#3C4247;
+  --accent:#F0B323; --accent-ink:#8A6410;
+  --paper:#FAFBFC; --muted:#8A939C; --rule:#3C4247;
+  --sans:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --serif:Constantia,Georgia,Cambria,"Times New Roman",serif;
+  --gutter:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--ink); color:#E8EAEC;
+  font:16px/1.65 var(--serif);
+}
+.wrap{max-width:60rem;margin:0 auto;padding:0 var(--gutter)}
+h1,h2,h3,.sans{font-family:var(--sans)}
+a{color:var(--accent)}
+a:focus-visible,.buy:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* ---- hero --------------------------------------------------------------- */
+header{padding:4.5rem 0 3.5rem;border-bottom:1px solid var(--rule)}
+.mark{
+  font-family:var(--sans);font-size:.72rem;font-weight:700;
+  letter-spacing:.28em;color:var(--muted);margin:0 0 1.6rem
+}
+h1{
+  font-size:clamp(2.8rem,11vw,5.2rem);font-weight:700;letter-spacing:-.03em;
+  line-height:1;margin:0;color:var(--accent)
+}
+h1 .stop{color:#fff}
+.sub{
+  font-family:var(--sans);font-weight:700;color:#fff;
+  font-size:clamp(1.05rem,3.4vw,1.5rem);line-height:1.35;
+  margin:1.5rem 0 0;max-width:24ch
+}
+.vol{
+  font-family:var(--sans);font-size:.72rem;font-weight:700;letter-spacing:.22em;
+  color:var(--accent);margin:2rem 0 0
+}
+.vol::before{content:"";display:block;width:2.2rem;height:3px;background:var(--accent);margin-bottom:.7rem}
+
+/* ---- buy ---------------------------------------------------------------- */
+.buybox{display:flex;flex-wrap:wrap;gap:1.3rem;align-items:center;margin:2.6rem 0 0}
+.buy{
+  display:inline-block;background:var(--accent);color:var(--ink);
+  font-family:var(--sans);font-weight:700;font-size:1.05rem;
+  padding:.85rem 1.8rem;border-radius:3px;text-decoration:none;
+}
+.buy:hover{background:#FFC63D}
+.price{font-family:var(--sans);font-size:.95rem;color:var(--muted)}
+.price b{color:#fff;font-size:1.25rem}
+.was{text-decoration:line-through;opacity:.65;margin-left:.45rem}
+.until{display:block;font-size:.8rem;margin-top:.2rem}
+
+/* ---- sections ----------------------------------------------------------- */
+section{padding:3.4rem 0;border-bottom:1px solid var(--rule)}
+h2{
+  font-size:.75rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--accent);margin:0 0 1.6rem
+}
+h3{font-size:1.05rem;margin:0 0 .3rem;color:#fff}
+p{margin:0 0 1.1rem;max-width:62ch}
+p:last-child{margin-bottom:0}
+.lede{font-size:1.15rem}
+
+ul.plain{list-style:none;padding:0;margin:0;display:grid;gap:.85rem}
+ul.plain li{padding-left:1.4rem;position:relative;max-width:62ch}
+ul.plain li::before{
+  content:"";position:absolute;left:0;top:.62em;
+  width:.5rem;height:.5rem;background:var(--accent);border-radius:1px
+}
+
+ol.chapters{list-style:none;counter-reset:c;padding:0;margin:0;display:grid;gap:1.5rem}
+ol.chapters li{counter-increment:c;padding-left:3rem;position:relative}
+ol.chapters li::before{
+  content:counter(c);position:absolute;left:0;top:-.1rem;
+  font-family:var(--sans);font-weight:700;font-size:1.5rem;color:var(--ink-3)
+}
+ol.chapters p{color:#C4C9CD;font-size:.97rem;margin:0}
+
+.grid2{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
+.card{background:var(--ink-2);border-left:3px solid var(--accent);padding:1.1rem 1.3rem;border-radius:2px}
+.card p{font-size:.95rem;color:#C4C9CD;margin:.3rem 0 0}
+
+.note{background:var(--ink-2);border-left:3px solid var(--accent);padding:1.2rem 1.4rem;border-radius:2px}
+
+figure{margin:0}
+figure img{width:100%;height:auto;display:block;border-radius:3px}
+
+.cols{display:grid;gap:2.5rem;grid-template-columns:1fr}
+@media(min-width:48rem){
+  .cols{grid-template-columns:1fr 15rem;align-items:start}
+}
+
+footer{padding:3rem 0 4rem;font-size:.9rem;color:var(--muted)}
+footer p{max-width:62ch}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <p class="mark">AI APPRENTICE</p>
+    <h1>Foundations<span class="stop">.</span></h1>
+    <p class="sub">LLMs, Prompts, and Python for Microsoft Developers</p>
+    <p class="vol">BOOK I OF THREE</p>
+
+    <!-- PRICE: update both figures here and retire the launch line on 1 Jan 2027 -->
+    <div class="buybox">
+      <a class="buy" href="https://unoquest66.gumroad.com/l/ai-apprentice-foundations">Buy the book</a>
+      <span class="price">
+        <b>$15 USD</b><span class="was">$21.50</span>
+        <span class="until">Launch price until 1 January 2027</span>
+      </span>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap cols">
+    <div>
+      <p class="lede">You work in IT. You build Power Platform solutions, administer
+      Microsoft&nbsp;365, write PowerShell, or manage the people who do. A vendor told
+      you something was “AI-powered” this year and you privately suspect it wasn’t — and
+      you’d like to be able to tell.</p>
+      <p>This is four chapters and four projects for exactly that. No calculus, no
+      training models, no pretending four chapters can make you an AI engineer.</p>
+    </div>
+    <figure>
+      <img src="cover.png" alt="Cover of AI Apprentice: Foundations" width="1600" height="2560">
+    </figure>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>By the end you can</h2>
+    <ul class="plain">
+      <li>Tell whether a system is learning from data or following rules someone wrote,
+      and explain the difference to a director</li>
+      <li>Read any AI code sample and know what it does</li>
+      <li>Estimate what an AI feature costs to run for a year, from real numbers</li>
+      <li>Choose a model and a temperature for a task, and defend both</li>
+      <li>Write a prompt that produces output your code can parse</li>
+      <li>Tell whether a prompt actually works — rarer than it sounds, and the most
+      valuable skill in the book</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>The four chapters</h2>
+    <ol class="chapters">
+      <li>
+        <h3>What AI Actually Is</h3>
+        <p>The nesting from AI down to LLMs, why hallucination can’t be patched out,
+        and five questions for your next vendor meeting.</p>
+      </li>
+      <li>
+        <h3>Python for AI</h3>
+        <p>The fifteen percent of the language every SDK assumes you already know.</p>
+      </li>
+      <li>
+        <h3>Inside the Model</h3>
+        <p>Tokens, context windows, temperature, embeddings — what you’re billed for
+        and what constrains your design.</p>
+      </li>
+      <li>
+        <h3>Prompt Engineering</h3>
+        <p>Specification writing, structured output, prompt injection, and how to tell
+        a working prompt from a lucky one.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Four projects</h2>
+    <p>The chapters are scaffolding around these.</p>
+    <div class="grid2">
+      <div class="card"><h3>A deck</h3><p>Ten slides explaining AI to your own
+      colleagues, in your own organisation.</p></div>
+      <div class="card"><h3>A directory search</h3><p>Python that survives a malformed
+      file and a record with a missing field.</p></div>
+      <div class="card"><h3>A token audit</h3><p>What a real system at your workplace
+      would cost to run for a year.</p></div>
+      <div class="card"><h3>A prompt library</h3><p>Twenty evaluated test cases, scored
+      before and after one change.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>On accuracy</h2>
+    <div class="note">
+      <p>Every factual Python claim in chapter 2 is executed against a real interpreter
+      as part of the build — if one stops being true, the build fails. Where a number is
+      likely to move, the book tells you to look it up rather than printing a figure
+      that misleads you in six months.</p>
+    </div>
+    <p style="margin-top:1.4rem">47 pages, PDF — short on purpose. The four projects are
+    where the time goes.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>The series</h2>
+    <p><strong style="color:#fff">Building AI Applications</strong> — chatbots, vector
+    search and RAG on Azure.<br>
+    <strong style="color:#fff">Agents in Production</strong> — tool calling, MCP,
+    LangGraph, Azure AI Foundry.</p>
+    <p>Both are written next. Buy this one and you’ll get a discount code for each as it
+    ships — no subscription, nothing to cancel, and nothing charged until a book
+    exists.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Found an error, or something that has gone stale since publication?
+    <a href="mailto:hello@aiapprentice.io">hello@aiapprentice.io</a> — corrections go
+    into the next edition, which you get free.</p>
+    <p style="margin-top:1.4rem">© 2026 Sridhar Makineni. Not affiliated with Microsoft;
+    Microsoft, Azure, Microsoft&nbsp;365, Copilot and Power Platform are trademarks of
+    Microsoft Corporation.</p>
+  </div>
+</footer>
+
+</body>
+</html>
