@@ -113,6 +113,18 @@ everything below is checked at the same time.
 
 Only you can do these; none of them are in the repo.
 
+**Account prerequisites.** Gumroad blocks publishing until both are done, so they come
+before everything else:
+
+- **Connect a payout method.** The dashboard states plainly that products cannot be
+  published without one. Expect to supply bank details and tax information; if it asks
+  for anything that belongs to an employer rather than to you, stop and reconsider.
+- **Confirm the account email.** Features stay unavailable until the link is clicked.
+
+The account sits on a personal outlook.com address, which is the right call — it is not
+tied to an employer, so it survives a change of job along with the payouts and the buyer
+list attached to it.
+
 0. **The mail forward must be live first.** `<hello@aiapprentice.io>` is printed in the
    book's Notices page and in the description below. A PDF is permanent — once it is in
    someone's hands that address cannot be corrected. Verify it receives before you
@@ -136,6 +148,10 @@ Only you can do these; none of them are in the repo.
    people to Gumroad long after the page is live, including for visitors you can never
    contact to tell them to clear it.
 8. **Test `https://aiapprentice.io`** from a browser that has never visited it.
+
+**Worth doing while you are in there:** turn on the Gumroad follow page. It collects
+emails with no infrastructure on your side, and it is the Book II launch list the
+description already promises people. The dashboard lists it as "Build your tribe".
 
 Afterwards: the price genuinely becomes $21.50 on 1 January. Book I buyers are the
 launch list for *Building AI Applications* — that is what the description promises them,
