@@ -1,0 +1,18 @@
+// Cloudflare Workers deployment for aiapprentice.io.
+//
+// The site is three static files with no build step, so this is an assets-only
+// Worker: no "main", no server-side code, just a directory to serve. Cloudflare's
+// dashboard runs `npx wrangler deploy` from the repo root and reads this.
+//
+// Keep the dashboard's "Root directory" EMPTY. Setting it to "site" makes wrangler
+// look for this file inside site/ instead, and the deploy fails before it starts.
+//
+// site/index.html is written by hand; the images are rendered from the same typst
+// sources as the book's cover by tools/build_site.sh.
+{
+  "name": "ai-apprentice",
+  "compatibility_date": "2026-12-13",
+  "assets": {
+    "directory": "./site"
+  }
+}
