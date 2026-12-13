@@ -1,11 +1,11 @@
-"""Publish or update chapters on dev.to.
+"""Publish or update dev.to articles -- standalone posts, and chapters if enabled.
 
 Manuscript files stay clean for Leanpub, so publishing metadata lives in a sidecar
-next to each chapter: chapter-01.md -> chapter-01.publish.yml. Article ids are
+next to each file: chapter-01.md -> chapter-01.publish.yml. Article ids are
 recorded in .devto-map.json so a second run updates rather than duplicates.
 
-    python tools/publish_devto.py                       every chapter with a sidecar
-    python tools/publish_devto.py books/.../chapter-01.md   just one
+    python tools/publish_devto.py                        everything with a sidecar
+    python tools/publish_devto.py posts/five-....md      just one
 """
 
 import json
@@ -34,10 +34,19 @@ def request(method, url, payload, key):
         sys.exit(f"dev.to {method} {url} failed: {err.code} {err.read().decode('utf-8', 'replace')}")
 
 
-def chapters(argv):
+def articles(argv):
+    """Chapters and standalone posts, both sidecar-driven.
+
+    Posts live in posts/ and are written for dev.to directly. Chapters are the
+    book, and are all disabled by default -- publishing them free undercuts the
+    thing being sold, and their typst diagram blocks would arrive as unreadable
+    source. Re-enabling one means dealing with both.
+    """
     if argv:
         return [ROOT / argv[0]]
-    return sorted(ROOT.glob("books/*/manuscript/chapter-*.md"))
+    return sorted(ROOT.glob("books/*/manuscript/chapter-*.md")) + sorted(
+        ROOT.glob("posts/*.md")
+    )
 
 
 def main():
@@ -47,7 +56,7 @@ def main():
 
     published = json.loads(MAP.read_text(encoding="utf-8")) if MAP.exists() else {}
 
-    for chapter in chapters(sys.argv[1:]):
+    for chapter in articles(sys.argv[1:]):
         sidecar = chapter.with_suffix(".publish.yml")
         if not sidecar.exists():
             print(f"skip {chapter.name} — no sidecar")

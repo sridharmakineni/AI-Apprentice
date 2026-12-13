@@ -6,7 +6,7 @@ name: publish to dev.to
 on:
   push:
     branches: [main]
-    paths: ['books/**/manuscript/chapter-*.md']
+    paths: ['books/**/manuscript/chapter-*.md', 'posts/*.md']
   workflow_dispatch:
     inputs:
       chapter:

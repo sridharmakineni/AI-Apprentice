@@ -5,7 +5,7 @@ title: "Python for AI"
 series: "AI Apprentice"
 tags: [python,beginners,ai,career]
 published: false
-devto: true
+devto: false   # see posts/ -- the book is sold, not given away
 
 # Empty until a site exists -- pointing this at a 404 hands away the SEO.
 canonical_url: ""

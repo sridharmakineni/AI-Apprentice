@@ -1,0 +1,21 @@
+# dev.to publishing metadata, same shape as the chapter sidecars.
+#
+# Set published: true only when you have read it through on dev.to's own preview.
+# A false value creates or updates the draft without making it live.
+
+title: "Five questions to ask any AI vendor"
+series: ""
+tags: [ai, career, beginners, azure]
+published: false
+devto: true
+
+# This post is original to dev.to -- it is written from the same thinking as the book's
+# first chapter, not copied from it -- so dev.to IS the canonical home and this stays
+# empty. Set it only if the same text is ever published on aiapprentice.io, in which
+# case it should point there.
+canonical_url: ""
+
+# Not read by the publisher -- notes for the manual channels.
+manual_channels:
+  linkedin: "Post questions 1 and 2 in full, then link to dev.to for the rest."
+  facebook: "No practical write API for personal profiles. Manual."
