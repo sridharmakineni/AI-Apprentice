@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deep Learning — Stage 3 of AI | AI Apprentice</title>
+<meta name="description" content="A branch of ML using multi-layered neural networks that learn useful features automatically from very large datasets.">
+<meta property="og:title" content="Deep Learning — Stage 3 of AI | AI Apprentice">
+<meta property="og:description" content="A branch of ML using multi-layered neural networks that learn useful features automatically from very large datasets.">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://aiapprentice.io/stages/3-deep-learning.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2326292B'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23F0B323'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../index.html">AI APPRENTICE</a>
+    <nav>
+      <a href="../stages/index.html">Stages</a>
+      <a href="../index.html#book">The book</a>
+    </nav>
+  </div>
+</div>
+
+<div class="pagehead">
+  <div class="wrap">
+    <p class="eyebrow">STAGE 3 OF SEVEN</p>
+    <h1>Deep Learning<span class="stop">.</span></h1>
+    <p class="standfirst">A branch of ML using multi-layered neural networks that learn useful features automatically from very large datasets.</p>
+    <p class="era">2010s onward</p>
+  </div>
+</div>
+<section><div class="wrap"><h2>At a glance</h2><dl class="snapshot"><div><dt>Core idea</dt><dd>Stack many layers of simple &quot;neurons&quot;; each layer learns increasingly abstract patterns (edges, shapes, objects).</dd></div><div><dt>Everyday analogy</dt><dd>Like a team of specialists passing work down an assembly line, each refining what the last one found.</dd></div><div><dt>Difficulty</dt><dd>Intermediate</dd></div><div><dt>Time to learn basics</dt><dd>8–10 weeks</dd></div><div><dt>Prerequisites</dt><dd>Python, ML basics, comfort with basic maths (vectors, derivatives helpful)</dd></div></dl></div></section>
+<section><div class="wrap"><h2>The concepts</h2><div class="tablewrap"><table><thead><tr><th>Term</th><th>What it means</th><th>Example</th></tr></thead><tbody><tr><td><strong>Neural network</strong></td><td>Layers of connected nodes with adjustable weights.</td><td>Image classifier with several layers</td></tr><tr><td><strong>Training / backpropagation</strong></td><td>Adjust weights step by step to reduce errors.</td><td>Loss falls as training continues</td></tr><tr><td><strong>CNN (convolutional network)</strong></td><td>Network suited to images.</td><td>Face recognition</td></tr><tr><td><strong>RNN / Transformer</strong></td><td>Networks for sequences such as text and speech; Transformers dominate today.</td><td>Speech-to-text, translation</td></tr><tr><td><strong>GPU</strong></td><td>Chips that make training large networks practical.</td><td>Training on cloud GPUs</td></tr><tr><td><strong>Transfer learning</strong></td><td>Reuse a pretrained model and adapt it to your task.</td><td>Fine-tune a vision model on 500 images</td></tr><tr><td><strong>Embedding</strong></td><td>A numerical representation capturing meaning.</td><td>Similar words sit close together</td></tr></tbody></table></div></div></section>
+<section><div class="wrap"><h2>Where it is already used</h2><div class="tablewrap"><table><thead><tr><th>Where</th><th>What it does</th><th>Why it helps</th></tr></thead><tbody><tr><td><strong>Phone face unlock</strong></td><td>Recognizes your face from camera images</td><td>Convenience and security</td></tr><tr><td><strong>Medical imaging support</strong></td><td>Highlights suspicious areas in scans for clinicians</td><td>Second pair of eyes (human decides)</td></tr><tr><td><strong>Voice assistants and captions</strong></td><td>Converts speech to text</td><td>Accessibility and hands-free use</td></tr></tbody></table></div></div></section>
+<section><div class="wrap"><h2>How to learn it</h2><ol class="timeline"><li><div class="when">Weeks 1–2</div><div><h3>Foundations</h3><p>Python, NumPy, PyTorch basics; watch 3Blue1Brown neural network series</p><p class="outcome">→ Understand what a neuron and layer do</p></div></li><li><div class="when">Weeks 3–4</div><div><h3>First network</h3><p>Build a digit classifier (MNIST) in PyTorch or Keras</p><p class="outcome">→ Train, test, plot loss</p></div></li><li><div class="when">Weeks 5–6</div><div><h3>Images</h3><p>fast.ai lessons: transfer learning with CNNs</p><p class="outcome">→ Custom image classifier</p></div></li><li><div class="when">Weeks 7–8</div><div><h3>Text and sequences</h3><p>Intro to embeddings and Transformers; Karpathy&#x27;s Zero to Hero</p><p class="outcome">→ Conceptual grasp of modern models</p></div></li><li><div class="when">Weeks 9–10</div><div><h3>Project</h3><p>Pick a real dataset, train, evaluate, write up limitations</p><p class="outcome">→ Portfolio project</p></div></li></ol></div></section>
+<section><div class="wrap"><h2>Resources</h2><div class="tablewrap"><table><caption>Listed by title and provider only — check availability and pricing yourself.</caption><thead><tr><th>Resource</th><th>Type</th><th>Why it helps</th></tr></thead><tbody><tr><td><strong>Practical Deep Learning for Coders (fast.ai)</strong></td><td>Free course</td><td>Top-down, hands-on</td></tr><tr><td><strong>Neural Networks: Zero to Hero (Andrej Karpathy)</strong></td><td>Video series</td><td>Builds networks from scratch to understand them</td></tr><tr><td><strong>Deep Learning Specialization (DeepLearning.AI)</strong></td><td>Course</td><td>Structured theory and practice</td></tr><tr><td><strong>3Blue1Brown: Neural networks</strong></td><td>Videos</td><td>Best visual intuition</td></tr><tr><td><strong>PyTorch tutorials</strong></td><td>Docs</td><td>Official, up-to-date examples</td></tr></tbody></table></div></div></section>
+<section><div class="wrap"><h2>Build something</h2><div class="cards"><div class="card"><span class="lvl">Beginner</span><h3>Handwritten digit recognizer</h3><p>MNIST with a simple network</p><p class="outcome" style="color:var(--muted);font-size:.84rem">Shows: Training loop basics</p></div><div class="card"><span class="lvl">Intermediate</span><h3>Custom image classifier</h3><p>Transfer learning on your own photo set</p><p class="outcome" style="color:var(--muted);font-size:.84rem">Shows: Practical vision workflow</p></div><div class="card"><span class="lvl">Advanced</span><h3>Sentiment or audio classifier</h3><p>Fine-tune a pretrained Transformer</p><p class="outcome" style="color:var(--muted);font-size:.84rem">Shows: Working with modern models</p></div></div></div></section>
+<section><div class="wrap"><h2>What it is worth at work</h2><div class="tablewrap"><table><thead><tr><th>Skill area</th><th>How it applies</th></tr></thead><tbody><tr><td><strong>Computer vision and speech</strong></td><td>Document scanning, quality inspection, transcription</td></tr><tr><td><strong>ML engineering</strong></td><td>Specialist roles training and deploying models</td></tr><tr><td><strong>Informed evaluation</strong></td><td>Judge vendor claims about AI accuracy</td></tr></tbody></table></div></div></section>
+<section><div class="wrap"><h2>What goes wrong</h2><div class="tablewrap"><table><thead><tr><th>Pitfall</th><th>Why it matters</th><th>What to do</th></tr></thead><tbody><tr><td><strong>Needs lots of data and compute</strong></td><td>Costly and slow to train</td><td>Use pretrained models and transfer learning</td></tr><tr><td><strong>Black box</strong></td><td>Hard to explain individual decisions</td><td>Use explainability tools; keep humans in the loop</td></tr><tr><td><strong>Data bias</strong></td><td>Image and speech systems can perform unevenly across groups</td><td>Test on diverse data</td></tr></tbody></table></div></div></section>
+<section><div class="wrap"><h2>Check yourself</h2><details><summary>What makes deep learning &quot;deep&quot;?</summary><p>Many layers in the neural network.</p></details><details><summary>Why use transfer learning?</summary><p>It saves data, time and cost.</p></details><details><summary>What hardware speeds up training?</summary><p>GPUs.</p></details><details><summary>Name an architecture for images and one for text.</summary><p>CNN for images; Transformer for text.</p></details></div></section>
+<section><div class="wrap"><h2>Going deeper</h2><div class="book none"><p><strong>We have nothing of our own for this stage, and that is the honest answer.</strong> The free courses listed above are the ones worth your time — they are better than anything we would write here. The AI Apprentice books start at Stage 4.</p></div><div class="pager"><a href="2-machine-learning.html">← Stage 2</a><a href="4-generative-ai.html">Stage 4 →</a></div></div></section>
+
+<footer>
+  <div class="wrap">
+    <p>Part of <a href="../index.html">AI Apprentice</a>, a three-book series on
+    building AI systems for people who work in IT. Corrections and anything that has
+    gone stale: <a href="mailto:hello@aiapprentice.io">hello@aiapprentice.io</a>.</p>
+    <p style="margin-top:1.2rem">© 2026 Sridhar Makineni. Not affiliated with Microsoft,
+    Anthropic, OpenAI, Google or any provider named on this site. Courses and books are
+    listed by title only — check current availability and pricing yourself.</p>
+  </div>
+</footer>
+
+</body>
+</html>

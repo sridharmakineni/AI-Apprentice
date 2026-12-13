@@ -1,0 +1,547 @@
+{
+  "title": "Stages of AI: Detailed Learning Guide",
+  "version": "1.0",
+  "last_updated": "2026-12-13",
+  "language": "en-CA",
+  "note": "Resources are named by title and provider only; check current availability and pricing.",
+  "overview": [
+    {
+      "#": 1,
+      "Stage": "Rule-Based / Expert Systems",
+      "Definition": "Computers follow hand-written \"if-then\" rules created by human experts. No learning.",
+      "Key Idea / How It Works": "Humans encode knowledge as rules; the system applies them.",
+      "Practical Example": "Tax software asking questions and applying CRA rules; a bank flagging transactions over a fixed amount.",
+      "Era": "1950s–1980s",
+      "Best Way to Learn": "Learn the logic first: flowcharts, decision trees, basic programming or Excel IF formulas. Try a no-code rules tool.",
+      "How to Use It as a Skill": "Process automation, compliance checks, business-rule design, chatbot flows.",
+      "Starter Project Idea": "Build a leave-eligibility or fee-calculator checker in Excel with nested IF rules."
+    },
+    {
+      "#": 2,
+      "Stage": "Machine Learning (ML)",
+      "Definition": "Systems learn patterns from data instead of being explicitly programmed.",
+      "Key Idea / How It Works": "Feed in labelled data; the algorithm finds patterns and predicts.",
+      "Practical Example": "Email spam filter; predicting customer churn; credit scoring.",
+      "Era": "1990s–2000s",
+      "Best Way to Learn": "Take Andrew Ng's Machine Learning Specialization or Google's ML Crash Course; practise on Kaggle Learn with small datasets.",
+      "How to Use It as a Skill": "Data analysis, forecasting, prediction, reporting. Valued in almost every department.",
+      "Starter Project Idea": "Predict student/customer churn or room bookings from a public CSV using scikit-learn."
+    },
+    {
+      "#": 3,
+      "Stage": "Deep Learning",
+      "Definition": "ML using multi-layered neural networks that learn features automatically from large data.",
+      "Key Idea / How It Works": "Many layers of artificial neurons; needs lots of data and compute (GPUs).",
+      "Practical Example": "Face unlock on your phone; medical image scans; voice assistants recognising speech.",
+      "Era": "2010s",
+      "Best Way to Learn": "Learn Python basics, then fast.ai (practical first) and Andrej Karpathy's \"Neural Networks: Zero to Hero\" for the theory.",
+      "How to Use It as a Skill": "Image, speech and document recognition; specialist ML engineering roles.",
+      "Starter Project Idea": "Train an image classifier (e.g. recognise plant types or damaged vs. good items) on Kaggle."
+    },
+    {
+      "#": 4,
+      "Stage": "Generative AI",
+      "Definition": "Models that create new content (text, images, audio, code, video) rather than just classify or predict.",
+      "Key Idea / How It Works": "Large models (Transformers) trained on huge datasets predict the next token/pixel to generate output.",
+      "Practical Example": "ChatGPT, Claude or Copilot drafting an email; image generators; code assistants.",
+      "Era": "2020s",
+      "Best Way to Learn": "Use it daily: write, summarize and brainstorm with an AI assistant. Learn prompting (Anthropic's prompt engineering guide, DeepLearning.AI short courses).",
+      "How to Use It as a Skill": "Prompt engineering, content drafting, summarizing, coding help, learning faster. The easiest skill to apply right away.",
+      "Starter Project Idea": "Build a reusable prompt library for your job (meeting notes, emails, reports) and measure time saved."
+    },
+    {
+      "#": 5,
+      "Stage": "Agentic AI",
+      "Definition": "AI that plans, uses tools and takes multi-step actions toward a goal with limited human supervision.",
+      "Key Idea / How It Works": "LLM + memory + tools (search, code, apps) + a loop of plan → act → check.",
+      "Practical Example": "An AI agent that researches a topic, builds a spreadsheet, books a meeting and emails the summary.",
+      "Era": "2024–today",
+      "Best Way to Learn": "Learn tool use and workflows: DeepLearning.AI agent courses, Hugging Face Agents course, then try Claude Code, Cowork or no-code agent builders.",
+      "How to Use It as a Skill": "Workflow automation, research assistants, AI product design. High-demand emerging skill.",
+      "Starter Project Idea": "Create an agent that gathers info from several sources, builds a summary spreadsheet and drafts an email."
+    },
+    {
+      "#": 6,
+      "Stage": "Artificial General Intelligence (AGI)",
+      "Definition": "Hypothetical AI matching human-level ability across most intellectual tasks, able to learn any new task.",
+      "Key Idea / How It Works": "General reasoning, transfer learning and common sense across domains.",
+      "Practical Example": "One system that could be a doctor, lawyer and engineer and learn new fields as flexibly as a person. (Not yet achieved.)",
+      "Era": "Future / debated",
+      "Best Way to Learn": "Read, don't build: Elements of AI (Univ. of Helsinki), Stanford AI Index, books on AI safety. Follow debate from both optimists and sceptics.",
+      "How to Use It as a Skill": "Strategic planning, policy, risk and ethics roles, informed leadership.",
+      "Starter Project Idea": "Write a 2-page briefing for your team on what AGI claims mean for your sector, with sources."
+    },
+    {
+      "#": 7,
+      "Stage": "Artificial Super Intelligence (ASI)",
+      "Definition": "Hypothetical AI far surpassing the best human minds in virtually every field.",
+      "Key Idea / How It Works": "Self-improving intelligence beyond human capability.",
+      "Practical Example": "An AI independently solving open scientific problems such as curing all cancers. (Theoretical.)",
+      "Era": "Future / speculative",
+      "Best Way to Learn": "Study AI safety, ethics and governance (BlueDot Impact courses, Anthropic and other labs' published research).",
+      "How to Use It as a Skill": "Responsible-AI, governance and policy work; thoughtful public discussion.",
+      "Starter Project Idea": "Host a reading group or create an AI-risk checklist for your organization's AI projects."
+    }
+  ],
+  "stages": [
+    {
+      "id": 1,
+      "tab": "1 Rule-Based",
+      "title": "Stage 1: Rule-Based / Expert Systems",
+      "era": "1950s–1980s (still widely used today)",
+      "snapshot": {
+        "Definition": "Computer programs that make decisions by following explicit \"if-then\" rules written by human experts. They do not learn from data.",
+        "Core idea": "Capture an expert's knowledge as rules; an \"inference engine\" applies the rules to the facts to reach a conclusion.",
+        "Everyday analogy": "A paper decision-flowchart on a help-desk wall: answer yes/no questions and it tells you what to do.",
+        "Difficulty": "Beginner",
+        "Time to learn basics": "1–2 weeks",
+        "Prerequisites": "Logical thinking; basic Excel or any programming language helps."
+      },
+      "key_concepts": [
+        { "term": "Rule (If-Then)", "plain_meaning": "A condition and an action: IF income > limit THEN reject.", "example": "Tax software eligibility check" },
+        { "term": "Knowledge base", "plain_meaning": "The collection of rules and facts supplied by experts.", "example": "A list of medical symptoms and diagnoses" },
+        { "term": "Inference engine", "plain_meaning": "The component that applies rules to facts to reach a conclusion.", "example": "Forward chaining: start from facts, fire rules" },
+        { "term": "Decision tree / flowchart", "plain_meaning": "A visual way to lay out rules as branching yes/no questions.", "example": "Customer-support troubleshooting script" },
+        { "term": "Brittleness", "plain_meaning": "Rule systems fail on situations nobody wrote a rule for.", "example": "A chatbot that cannot handle an unexpected question" }
+      ],
+      "real_world_examples": [
+        { "where_used": "Tax and benefits software", "what_it_does": "Asks questions and applies legislated rules to calculate results", "benefit": "Consistent, auditable decisions" },
+        { "where_used": "Bank fraud rules", "what_it_does": "Flags transactions over a set amount or from unusual locations", "benefit": "Fast and easy to explain" },
+        { "where_used": "MYCIN (1970s)", "what_it_does": "Early medical expert system suggesting antibiotics from symptoms and tests", "benefit": "Showed AI could assist experts" }
+      ],
+      "learning_path": [
+        { "when": "Week 1", "focus": "Logic and rules", "activities": "Learn IF/AND/OR logic; draw 3 decision flowcharts for tasks you know well", "outcome": "You can turn a process into rules" },
+        { "when": "Week 2", "focus": "Build and test", "activities": "Implement your flowchart as nested IF formulas in Excel or a no-code tool; test edge cases", "outcome": "A working rule-based checker" }
+      ],
+      "resources": [
+        { "resource": "CS50's Introduction to AI with Python (Harvard)", "type": "Free course", "why_it_helps": "Covers logic and knowledge-based systems in the early lectures" },
+        { "resource": "Artificial Intelligence: A Modern Approach (Russell & Norvig)", "type": "Textbook", "why_it_helps": "The standard reference for classical AI" },
+        { "resource": "Microsoft Power Automate / Excel IF formulas", "type": "Tools", "why_it_helps": "Practise business-rule automation with no code" },
+        { "resource": "Drools (open-source rules engine)", "type": "Tool", "why_it_helps": "See how enterprises manage large rule sets" }
+      ],
+      "projects": [
+        { "level": "Beginner", "project": "Eligibility checker", "how_to_build": "Excel nested IFs for a fee, leave or discount policy", "skill_demonstrated": "Rule design and testing" },
+        { "level": "Intermediate", "project": "Troubleshooting bot", "how_to_build": "Flowchart-driven chatbot in a no-code builder", "skill_demonstrated": "Conversation flow design" },
+        { "level": "Advanced", "project": "Rules engine in Python", "how_to_build": "Write 20+ rules with a simple forward-chaining loop", "skill_demonstrated": "Understanding inference engines" }
+      ],
+      "skills": [
+        { "skill_area": "Process automation", "how_it_applies": "Convert policies and procedures into reliable automated checks" },
+        { "skill_area": "Compliance and business analysis", "how_it_applies": "Document rules clearly so they are auditable" },
+        { "skill_area": "Hybrid design", "how_it_applies": "Use rules for guardrails around ML or generative AI outputs" }
+      ],
+      "pitfalls": [
+        { "pitfall": "Rules explode in number", "why_it_matters": "Hundreds of rules become hard to maintain", "how_to_handle": "Group rules, document owners, review regularly" },
+        { "pitfall": "Cannot handle the unexpected", "why_it_matters": "No rule means no answer", "how_to_handle": "Add a \"send to human\" fallback" },
+        { "pitfall": "Knowledge goes stale", "why_it_matters": "Policies change but rules do not", "how_to_handle": "Schedule rule reviews and keep version history" }
+      ],
+      "self_check": [
+        { "question": "What is the difference between rule-based AI and machine learning?", "answer_hint": "Rules are written by humans; ML learns patterns from data." },
+        { "question": "Name one strength of rule-based systems.", "answer_hint": "Transparent, predictable and easy to audit." },
+        { "question": "Why are they called brittle?", "answer_hint": "They fail on cases outside the written rules." },
+        { "question": "Give a task where rules are better than ML.", "answer_hint": "Applying fixed legal or policy thresholds." }
+      ]
+    },
+    {
+      "id": 2,
+      "tab": "2 Machine Learning",
+      "title": "Stage 2: Machine Learning (ML)",
+      "era": "1990s–2000s (mainstream in business today)",
+      "snapshot": {
+        "Definition": "Systems that learn patterns from data and use them to predict or decide, instead of following hand-written rules.",
+        "Core idea": "Give an algorithm many examples (data) so it finds the pattern itself, then apply it to new cases.",
+        "Everyday analogy": "A child learns what a dog is by seeing many dogs, not by memorizing a definition.",
+        "Difficulty": "Beginner to intermediate",
+        "Time to learn basics": "6–8 weeks (5 hours/week)",
+        "Prerequisites": "Spreadsheets, basic statistics, introductory Python"
+      },
+      "key_concepts": [
+        { "term": "Supervised learning", "plain_meaning": "Learn from labelled examples (input and correct answer).", "example": "Predicting house price from past sales" },
+        { "term": "Unsupervised learning", "plain_meaning": "Find structure in unlabelled data.", "example": "Grouping customers into segments" },
+        { "term": "Reinforcement learning", "plain_meaning": "Learn by trial and reward.", "example": "A program learning to play a game" },
+        { "term": "Training / test split", "plain_meaning": "Hold back data to check the model works on unseen cases.", "example": "80% train, 20% test" },
+        { "term": "Overfitting", "plain_meaning": "Model memorizes training data and fails on new data.", "example": "Perfect on practice, poor in real life" },
+        { "term": "Features and labels", "plain_meaning": "Inputs used to predict, and the answer being predicted.", "example": "Features: age, usage. Label: churned (yes/no)" },
+        { "term": "Evaluation metrics", "plain_meaning": "Measures such as accuracy, precision, recall, RMSE.", "example": "Recall matters for spotting fraud" }
+      ],
+      "real_world_examples": [
+        { "where_used": "Email spam filter", "what_it_does": "Classifies email as spam or not from past labelled examples", "benefit": "Saves time and blocks threats" },
+        { "where_used": "Demand forecasting", "what_it_does": "Predicts sales or enrolment from historical data", "benefit": "Better planning" },
+        { "where_used": "Credit scoring", "what_it_does": "Estimates likelihood of repayment", "benefit": "Faster, more consistent decisions (needs fairness checks)" }
+      ],
+      "learning_path": [
+        { "when": "Weeks 1–2", "focus": "Data foundations", "activities": "Pandas, charts, basic statistics; clean a messy CSV", "outcome": "Comfortable exploring data" },
+        { "when": "Weeks 3–4", "focus": "First models", "activities": "Linear/logistic regression and decision trees with scikit-learn", "outcome": "Train and evaluate a model" },
+        { "when": "Weeks 5–6", "focus": "Better models", "activities": "Random forests, cross-validation, feature engineering", "outcome": "Improve a model methodically" },
+        { "when": "Weeks 7–8", "focus": "Project", "activities": "Complete a Kaggle-style end-to-end project and write it up", "outcome": "Portfolio piece" }
+      ],
+      "resources": [
+        { "resource": "Machine Learning Specialization (Andrew Ng, DeepLearning.AI / Coursera)", "type": "Course", "why_it_helps": "Best-known beginner path with strong intuition" },
+        { "resource": "Google Machine Learning Crash Course", "type": "Free course", "why_it_helps": "Short, practical, with exercises" },
+        { "resource": "Kaggle Learn: Intro and Intermediate ML", "type": "Free micro-courses", "why_it_helps": "Hands-on notebooks with real data" },
+        { "resource": "Hands-On Machine Learning (Aurélien Géron)", "type": "Book", "why_it_helps": "Practical Python with scikit-learn" },
+        { "resource": "StatQuest (YouTube)", "type": "Videos", "why_it_helps": "Clear explanations of statistics and ML ideas" }
+      ],
+      "projects": [
+        { "level": "Beginner", "project": "Predict house prices", "how_to_build": "Public housing dataset, linear regression", "skill_demonstrated": "Regression basics" },
+        { "level": "Intermediate", "project": "Customer churn model", "how_to_build": "Classification, confusion matrix, feature importance", "skill_demonstrated": "Business-style prediction" },
+        { "level": "Advanced", "project": "End-to-end forecasting app", "how_to_build": "Pipeline plus simple dashboard (Streamlit)", "skill_demonstrated": "Deployment mindset" }
+      ],
+      "skills": [
+        { "skill_area": "Data analysis and prediction", "how_it_applies": "Forecasting, segmentation, anomaly detection in any department" },
+        { "skill_area": "Decision support", "how_it_applies": "Turn historical data into evidence for planning" },
+        { "skill_area": "Data literacy", "how_it_applies": "Ask whether data is representative and results are reliable" }
+      ],
+      "pitfalls": [
+        { "pitfall": "Poor quality data", "why_it_matters": "\"Garbage in, garbage out\"", "how_to_handle": "Clean, document and validate data first" },
+        { "pitfall": "Bias in data", "why_it_matters": "Models can repeat historical unfairness", "how_to_handle": "Check performance across groups" },
+        { "pitfall": "Overfitting", "why_it_matters": "Looks great in testing, fails in real use", "how_to_handle": "Use held-out data and cross-validation" },
+        { "pitfall": "Personal data", "why_it_matters": "Features may identify people", "how_to_handle": "Minimize, anonymize and follow your organization's privacy rules" }
+      ],
+      "self_check": [
+        { "question": "Supervised vs unsupervised learning?", "answer_hint": "Labelled answers vs finding patterns without labels." },
+        { "question": "Why split data into training and test sets?", "answer_hint": "To check performance on unseen data." },
+        { "question": "What is overfitting?", "answer_hint": "Memorizing training data rather than learning general patterns." },
+        { "question": "Which metric might matter more than accuracy for rare events?", "answer_hint": "Recall or precision." }
+      ]
+    },
+    {
+      "id": 3,
+      "tab": "3 Deep Learning",
+      "title": "Stage 3: Deep Learning",
+      "era": "2010s onward",
+      "snapshot": {
+        "Definition": "A branch of ML using multi-layered neural networks that learn useful features automatically from very large datasets.",
+        "Core idea": "Stack many layers of simple \"neurons\"; each layer learns increasingly abstract patterns (edges, shapes, objects).",
+        "Everyday analogy": "Like a team of specialists passing work down an assembly line, each refining what the last one found.",
+        "Difficulty": "Intermediate",
+        "Time to learn basics": "8–10 weeks",
+        "Prerequisites": "Python, ML basics, comfort with basic maths (vectors, derivatives helpful)"
+      },
+      "key_concepts": [
+        { "term": "Neural network", "plain_meaning": "Layers of connected nodes with adjustable weights.", "example": "Image classifier with several layers" },
+        { "term": "Training / backpropagation", "plain_meaning": "Adjust weights step by step to reduce errors.", "example": "Loss falls as training continues" },
+        { "term": "CNN (convolutional network)", "plain_meaning": "Network suited to images.", "example": "Face recognition" },
+        { "term": "RNN / Transformer", "plain_meaning": "Networks for sequences such as text and speech; Transformers dominate today.", "example": "Speech-to-text, translation" },
+        { "term": "GPU", "plain_meaning": "Chips that make training large networks practical.", "example": "Training on cloud GPUs" },
+        { "term": "Transfer learning", "plain_meaning": "Reuse a pretrained model and adapt it to your task.", "example": "Fine-tune a vision model on 500 images" },
+        { "term": "Embedding", "plain_meaning": "A numerical representation capturing meaning.", "example": "Similar words sit close together" }
+      ],
+      "real_world_examples": [
+        { "where_used": "Phone face unlock", "what_it_does": "Recognizes your face from camera images", "benefit": "Convenience and security" },
+        { "where_used": "Medical imaging support", "what_it_does": "Highlights suspicious areas in scans for clinicians", "benefit": "Second pair of eyes (human decides)" },
+        { "where_used": "Voice assistants and captions", "what_it_does": "Converts speech to text", "benefit": "Accessibility and hands-free use" }
+      ],
+      "learning_path": [
+        { "when": "Weeks 1–2", "focus": "Foundations", "activities": "Python, NumPy, PyTorch basics; watch 3Blue1Brown neural network series", "outcome": "Understand what a neuron and layer do" },
+        { "when": "Weeks 3–4", "focus": "First network", "activities": "Build a digit classifier (MNIST) in PyTorch or Keras", "outcome": "Train, test, plot loss" },
+        { "when": "Weeks 5–6", "focus": "Images", "activities": "fast.ai lessons: transfer learning with CNNs", "outcome": "Custom image classifier" },
+        { "when": "Weeks 7–8", "focus": "Text and sequences", "activities": "Intro to embeddings and Transformers; Karpathy's Zero to Hero", "outcome": "Conceptual grasp of modern models" },
+        { "when": "Weeks 9–10", "focus": "Project", "activities": "Pick a real dataset, train, evaluate, write up limitations", "outcome": "Portfolio project" }
+      ],
+      "resources": [
+        { "resource": "Practical Deep Learning for Coders (fast.ai)", "type": "Free course", "why_it_helps": "Top-down, hands-on" },
+        { "resource": "Neural Networks: Zero to Hero (Andrej Karpathy)", "type": "Video series", "why_it_helps": "Builds networks from scratch to understand them" },
+        { "resource": "Deep Learning Specialization (DeepLearning.AI)", "type": "Course", "why_it_helps": "Structured theory and practice" },
+        { "resource": "3Blue1Brown: Neural networks", "type": "Videos", "why_it_helps": "Best visual intuition" },
+        { "resource": "PyTorch tutorials", "type": "Docs", "why_it_helps": "Official, up-to-date examples" }
+      ],
+      "projects": [
+        { "level": "Beginner", "project": "Handwritten digit recognizer", "how_to_build": "MNIST with a simple network", "skill_demonstrated": "Training loop basics" },
+        { "level": "Intermediate", "project": "Custom image classifier", "how_to_build": "Transfer learning on your own photo set", "skill_demonstrated": "Practical vision workflow" },
+        { "level": "Advanced", "project": "Sentiment or audio classifier", "how_to_build": "Fine-tune a pretrained Transformer", "skill_demonstrated": "Working with modern models" }
+      ],
+      "skills": [
+        { "skill_area": "Computer vision and speech", "how_it_applies": "Document scanning, quality inspection, transcription" },
+        { "skill_area": "ML engineering", "how_it_applies": "Specialist roles training and deploying models" },
+        { "skill_area": "Informed evaluation", "how_it_applies": "Judge vendor claims about AI accuracy" }
+      ],
+      "pitfalls": [
+        { "pitfall": "Needs lots of data and compute", "why_it_matters": "Costly and slow to train", "how_to_handle": "Use pretrained models and transfer learning" },
+        { "pitfall": "Black box", "why_it_matters": "Hard to explain individual decisions", "how_to_handle": "Use explainability tools; keep humans in the loop" },
+        { "pitfall": "Data bias", "why_it_matters": "Image and speech systems can perform unevenly across groups", "how_to_handle": "Test on diverse data" }
+      ],
+      "self_check": [
+        { "question": "What makes deep learning \"deep\"?", "answer_hint": "Many layers in the neural network." },
+        { "question": "Why use transfer learning?", "answer_hint": "It saves data, time and cost." },
+        { "question": "What hardware speeds up training?", "answer_hint": "GPUs." },
+        { "question": "Name an architecture for images and one for text.", "answer_hint": "CNN for images; Transformer for text." }
+      ]
+    },
+    {
+      "id": 4,
+      "tab": "4 Generative AI",
+      "title": "Stage 4: Generative AI",
+      "era": "2020s (mass adoption from 2022)",
+      "snapshot": {
+        "Definition": "AI models that create new content such as text, images, audio, video and code, rather than only classifying or predicting.",
+        "Core idea": "Large models (mostly Transformers) trained on huge datasets learn patterns of language and media, then generate likely next pieces (tokens) to produce new output.",
+        "Everyday analogy": "An extremely well-read assistant that drafts quickly from your instructions but still needs you to check the facts.",
+        "Difficulty": "Beginner to use; intermediate to build with",
+        "Time to learn basics": "1–2 weeks to use well; 4–6 weeks to build apps",
+        "Prerequisites": "None to start. Python helps for building."
+      },
+      "key_concepts": [
+        { "term": "LLM (large language model)", "plain_meaning": "Model trained on massive text to understand and generate language.", "example": "Claude, GPT, Gemini" },
+        { "term": "Token", "plain_meaning": "Chunk of text the model reads and writes.", "example": "About ¾ of a word in English" },
+        { "term": "Prompt", "plain_meaning": "Your instruction and context to the model.", "example": "\"Summarize this in 5 bullets for executives\"" },
+        { "term": "Context window", "plain_meaning": "How much text the model can consider at once.", "example": "Long documents and chats" },
+        { "term": "Hallucination", "plain_meaning": "Confident but wrong or invented output.", "example": "A made-up citation" },
+        { "term": "RAG (retrieval-augmented generation)", "plain_meaning": "Fetch trusted documents and give them to the model before it answers.", "example": "Q&A over your policy manuals" },
+        { "term": "Fine-tuning", "plain_meaning": "Further training a model on your own examples.", "example": "Matching a house writing style" },
+        { "term": "Multimodal", "plain_meaning": "Handles text, images, audio and more.", "example": "Describing a chart image" }
+      ],
+      "real_world_examples": [
+        { "where_used": "Drafting and summarizing", "what_it_does": "Writes emails, reports, meeting notes from your input", "benefit": "Large time savings on routine writing" },
+        { "where_used": "Coding assistants", "what_it_does": "Suggest, explain and debug code", "benefit": "Faster development and learning" },
+        { "where_used": "Image and design tools", "what_it_does": "Create images, mockups and presentations from descriptions", "benefit": "Quick concepts and visuals" }
+      ],
+      "learning_path": [
+        { "when": "Week 1", "focus": "Use daily", "activities": "Use an AI assistant for real tasks; compare outputs; always verify facts", "outcome": "Practical fluency" },
+        { "when": "Week 2", "focus": "Prompting craft", "activities": "Clear instructions, examples, role, format, step-by-step requests; build a prompt library", "outcome": "Reliable, repeatable prompts" },
+        { "when": "Weeks 3–4", "focus": "How it works", "activities": "Learn tokens, context, hallucination, Transformers (Karpathy's intro to LLMs)", "outcome": "Understand limits" },
+        { "when": "Weeks 5–6", "focus": "Build with APIs", "activities": "Call an LLM API; add RAG over your own documents", "outcome": "A working document Q&A tool" }
+      ],
+      "resources": [
+        { "resource": "Anthropic prompt engineering documentation", "type": "Docs", "why_it_helps": "Official, practical prompting guidance" },
+        { "resource": "Generative AI for Everyone (Andrew Ng)", "type": "Course", "why_it_helps": "Non-technical overview and use cases" },
+        { "resource": "DeepLearning.AI short courses (prompting, RAG, LLM apps)", "type": "Free short courses", "why_it_helps": "Hands-on, 1–2 hours each" },
+        { "resource": "Hugging Face LLM Course", "type": "Free course", "why_it_helps": "Open models and Transformers in practice" },
+        { "resource": "\"Attention Is All You Need\" (2017 paper)", "type": "Research paper", "why_it_helps": "The Transformer foundation" }
+      ],
+      "projects": [
+        { "level": "Beginner", "project": "Personal prompt library", "how_to_build": "Templates for emails, summaries, reports; track time saved", "skill_demonstrated": "Prompting skill" },
+        { "level": "Intermediate", "project": "Document Q&A assistant", "how_to_build": "RAG over a set of PDFs you are allowed to use", "skill_demonstrated": "Retrieval and grounding" },
+        { "level": "Advanced", "project": "Custom writing assistant", "how_to_build": "API plus evaluation set to compare prompts/models", "skill_demonstrated": "Evaluating generative quality" }
+      ],
+      "skills": [
+        { "skill_area": "Prompt engineering and AI-assisted work", "how_it_applies": "Writing, research, analysis, learning faster" },
+        { "skill_area": "Content and communication", "how_it_applies": "First drafts, translation, summaries, presentations" },
+        { "skill_area": "Solution design", "how_it_applies": "Decide where generative AI fits and where it does not" }
+      ],
+      "pitfalls": [
+        { "pitfall": "Hallucinations", "why_it_matters": "Wrong facts delivered confidently", "how_to_handle": "Verify against trusted sources; use RAG and citations" },
+        { "pitfall": "Confidential data", "why_it_matters": "Pasting sensitive information into tools can expose it", "how_to_handle": "Use only approved tools and follow your organization's data guidance" },
+        { "pitfall": "Bias and copyright", "why_it_matters": "Outputs may reflect bias or resemble protected work", "how_to_handle": "Review outputs; do not publish unchecked" },
+        { "pitfall": "Over-reliance", "why_it_matters": "Skills fade if you stop thinking critically", "how_to_handle": "Treat AI as a draft partner, you stay accountable" }
+      ],
+      "self_check": [
+        { "question": "What is a hallucination?", "answer_hint": "Fluent but incorrect or invented output." },
+        { "question": "What does RAG do?", "answer_hint": "Supplies trusted documents to the model so answers are grounded." },
+        { "question": "What is a token?", "answer_hint": "A chunk of text the model processes." },
+        { "question": "Name three elements of a strong prompt.", "answer_hint": "Context, clear task, format/constraints (examples help)." }
+      ]
+    },
+    {
+      "id": 5,
+      "tab": "5 Agentic AI",
+      "title": "Stage 5: Agentic AI",
+      "era": "2024 onward (fast-moving)",
+      "snapshot": {
+        "Definition": "AI systems that pursue a goal by planning, using tools, taking multi-step actions and checking results, with limited human supervision.",
+        "Core idea": "An LLM acts as the \"brain\" in a loop: plan, act with a tool, observe the result, adjust, repeat until the goal is met.",
+        "Everyday analogy": "Instead of an advisor who only answers questions, a capable assistant who goes and does the task, then reports back.",
+        "Difficulty": "Intermediate",
+        "Time to learn basics": "4–6 weeks after Stage 4",
+        "Prerequisites": "Comfort with generative AI and prompting; Python helpful"
+      },
+      "key_concepts": [
+        { "term": "Agent", "plain_meaning": "An LLM-driven program that decides what steps to take to reach a goal.", "example": "Research assistant that browses and summarizes" },
+        { "term": "Tool use / function calling", "plain_meaning": "The model calls external tools such as search, code, calendars or databases.", "example": "Agent reads a spreadsheet then drafts an email" },
+        { "term": "Planning and reasoning", "plain_meaning": "Breaking a goal into steps and revising the plan.", "example": "Outline, gather sources, write, check" },
+        { "term": "Memory", "plain_meaning": "Short-term (conversation) and long-term (stored notes) context.", "example": "Remembering your preferences" },
+        { "term": "MCP (Model Context Protocol)", "plain_meaning": "An open standard for connecting AI to tools and data sources.", "example": "Connecting an assistant to files or apps" },
+        { "term": "Human-in-the-loop", "plain_meaning": "Person approves important or risky steps.", "example": "Approve before an email is sent" },
+        { "term": "Guardrails and evaluation", "plain_meaning": "Limits and tests that keep agents safe and reliable.", "example": "Restrict which actions an agent may take" }
+      ],
+      "real_world_examples": [
+        { "where_used": "Research and report agent", "what_it_does": "Searches multiple sources, compiles findings, builds a document", "benefit": "Hours of work reduced to minutes plus review" },
+        { "where_used": "Coding agent", "what_it_does": "Reads a codebase, edits files, runs tests, fixes errors", "benefit": "Faster software delivery with human review" },
+        { "where_used": "Operations assistant", "what_it_does": "Triage inbox, schedule meetings, update trackers", "benefit": "Frees time for higher-value work" }
+      ],
+      "learning_path": [
+        { "when": "Week 1", "focus": "Agent concepts", "activities": "Read Anthropic's \"Building effective agents\"; map a workflow you do manually", "outcome": "Know when an agent is the right tool" },
+        { "when": "Week 2", "focus": "Tool use", "activities": "Practise function calling with an API or a no-code agent builder", "outcome": "Agent that calls one tool" },
+        { "when": "Weeks 3–4", "focus": "Multi-step workflows", "activities": "Add planning, memory and approvals; try Claude Code or Cowork on a real task", "outcome": "End-to-end workflow" },
+        { "when": "Weeks 5–6", "focus": "Reliability", "activities": "Write test cases, add guardrails and logging, measure accuracy and time saved", "outcome": "Trustworthy, documented agent" }
+      ],
+      "resources": [
+        { "resource": "\"Building effective agents\" (Anthropic)", "type": "Article", "why_it_helps": "Practical patterns and advice" },
+        { "resource": "DeepLearning.AI agentic AI short courses", "type": "Free short courses", "why_it_helps": "Hands-on agent design patterns" },
+        { "resource": "Hugging Face Agents Course", "type": "Free course", "why_it_helps": "Build agents with open tools" },
+        { "resource": "Model Context Protocol documentation", "type": "Docs", "why_it_helps": "Understand how agents connect to tools" },
+        { "resource": "Claude Code and Cowork documentation", "type": "Docs", "why_it_helps": "Try real agentic workflows" }
+      ],
+      "projects": [
+        { "level": "Beginner", "project": "Single-tool assistant", "how_to_build": "Agent that looks up information and summarizes it", "skill_demonstrated": "Tool calling" },
+        { "level": "Intermediate", "project": "Research-to-spreadsheet agent", "how_to_build": "Gather sources, extract data, build a table, draft summary", "skill_demonstrated": "Multi-step planning" },
+        { "level": "Advanced", "project": "Approval-gated workflow agent", "how_to_build": "Multiple tools, logging, tests, human approval step", "skill_demonstrated": "Production-minded design" }
+      ],
+      "skills": [
+        { "skill_area": "Workflow automation", "how_it_applies": "Redesign work so people supervise and agents execute" },
+        { "skill_area": "AI product and process design", "how_it_applies": "Define goals, permissions, checks and success measures" },
+        { "skill_area": "Oversight and quality control", "how_it_applies": "Review agent output efficiently and catch errors" }
+      ],
+      "pitfalls": [
+        { "pitfall": "Compounding errors", "why_it_matters": "A mistake early in a long chain spreads", "how_to_handle": "Add checkpoints and tests" },
+        { "pitfall": "Too much autonomy", "why_it_matters": "Agents may take unwanted actions", "how_to_handle": "Limit permissions; require approval for risky steps" },
+        { "pitfall": "Security", "why_it_matters": "Malicious instructions hidden in web pages or files (prompt injection)", "how_to_handle": "Treat external content as untrusted; restrict tools" },
+        { "pitfall": "Cost and unpredictability", "why_it_matters": "Many model calls add up", "how_to_handle": "Set budgets, log usage, start small" }
+      ],
+      "self_check": [
+        { "question": "How is an agent different from a chatbot?", "answer_hint": "It plans and acts with tools toward a goal, not just answers." },
+        { "question": "What is human-in-the-loop?", "answer_hint": "A person approves key steps." },
+        { "question": "What is MCP?", "answer_hint": "An open standard linking AI to tools and data." },
+        { "question": "Why log and test agents?", "answer_hint": "To catch errors and prove reliability." }
+      ]
+    },
+    {
+      "id": 6,
+      "tab": "6 AGI",
+      "title": "Stage 6: Artificial General Intelligence (AGI)",
+      "era": "Future / actively debated",
+      "snapshot": {
+        "Definition": "Hypothetical AI that matches human-level ability across most intellectual tasks and can learn new tasks flexibly without being rebuilt.",
+        "Core idea": "General reasoning, learning efficiently from few examples, transferring knowledge across domains and understanding context like a person.",
+        "Everyday analogy": "A new graduate who can be trained into almost any profession, versus today's tools that are each strong in some areas.",
+        "Status": "Not achieved by widely agreed definitions. Experts disagree on timing and even on what counts.",
+        "Difficulty": "Conceptual (reading and discussion, not building)",
+        "Time to learn basics": "3–4 weeks of reading"
+      },
+      "key_concepts": [
+        { "term": "Narrow vs general", "plain_meaning": "Narrow AI does specific tasks; general AI would handle any intellectual task.", "example": "Chess engine vs a human-like generalist" },
+        { "term": "Transfer and generalization", "plain_meaning": "Applying learning from one area to another.", "example": "Learning a new software tool from one demo" },
+        { "term": "Benchmarks", "plain_meaning": "Tests used to compare AI with humans.", "example": "ARC-AGI, exams, reasoning tests" },
+        { "term": "Scaling debate", "plain_meaning": "Whether bigger models alone will reach AGI or new ideas are needed.", "example": "Scaling vs new architectures" },
+        { "term": "Definitions differ", "plain_meaning": "Companies and researchers define AGI differently.", "example": "Economic value vs cognitive ability" },
+        { "term": "Embodiment", "plain_meaning": "Some argue general intelligence needs interaction with the physical world.", "example": "Robotics research" }
+      ],
+      "real_world_examples": [
+        { "where_used": "Capability progress to watch", "what_it_does": "Models increasingly pass professional exams and write code, yet still make basic errors", "benefit": "Shows both progress and gaps" },
+        { "where_used": "Frontier lab research goals", "what_it_does": "Major labs state AGI-level systems as long-term goals", "benefit": "Drives investment and policy" },
+        { "where_used": "Policy discussions", "what_it_does": "Governments consider rules for increasingly capable systems", "benefit": "Shapes how AI is regulated" }
+      ],
+      "learning_path": [
+        { "when": "Week 1", "focus": "Foundations", "activities": "Complete Elements of AI; read a balanced AGI overview", "outcome": "Shared vocabulary" },
+        { "when": "Week 2", "focus": "Evidence and benchmarks", "activities": "Read the Stanford AI Index; study ARC-AGI and Chollet's \"On the Measure of Intelligence\"", "outcome": "Judge capability claims" },
+        { "when": "Week 3", "focus": "Competing views", "activities": "Read optimists and sceptics side by side", "outcome": "Balanced opinion" },
+        { "when": "Week 4", "focus": "Application", "activities": "Write a briefing on what increasingly capable AI means for your field", "outcome": "Strategic thinking" }
+      ],
+      "resources": [
+        { "resource": "Elements of AI (University of Helsinki)", "type": "Free course", "why_it_helps": "Non-technical introduction" },
+        { "resource": "Stanford AI Index Report", "type": "Annual report", "why_it_helps": "Data on AI progress, investment and policy" },
+        { "resource": "\"On the Measure of Intelligence\" (François Chollet)", "type": "Paper", "why_it_helps": "Critical view of how to define and measure intelligence" },
+        { "resource": "Human Compatible (Stuart Russell)", "type": "Book", "why_it_helps": "Accessible discussion of advanced AI" },
+        { "resource": "Published statements from frontier AI labs", "type": "Articles", "why_it_helps": "See how developers describe their own goals" }
+      ],
+      "projects": [
+        { "level": "Beginner", "project": "Claims tracker", "how_to_build": "Table of AGI predictions with source, date and definition used", "skill_demonstrated": "Source evaluation" },
+        { "level": "Intermediate", "project": "Two-page briefing", "how_to_build": "Implications of advanced AI for your team or sector", "skill_demonstrated": "Strategic communication" },
+        { "level": "Advanced", "project": "Scenario analysis", "how_to_build": "Three plausible futures with indicators to watch", "skill_demonstrated": "Foresight and risk thinking" }
+      ],
+      "skills": [
+        { "skill_area": "Strategic foresight", "how_it_applies": "Plan sensibly under uncertainty" },
+        { "skill_area": "Critical evaluation", "how_it_applies": "Separate evidence from hype" },
+        { "skill_area": "Leadership communication", "how_it_applies": "Explain AI developments clearly to non-experts" }
+      ],
+      "pitfalls": [
+        { "pitfall": "Hype and fear", "why_it_matters": "Headlines exaggerate both promise and risk", "how_to_handle": "Check sources and definitions" },
+        { "pitfall": "Moving goalposts", "why_it_matters": "Definitions change as AI improves", "how_to_handle": "Always ask \"defined how?\"" },
+        { "pitfall": "Ignoring today's AI", "why_it_matters": "Focusing on the future neglects present practical value and risks", "how_to_handle": "Keep building skills in Stages 2–5" }
+      ],
+      "self_check": [
+        { "question": "Why is AGI hard to define?", "answer_hint": "Different people use different tests and criteria." },
+        { "question": "Is AGI achieved today?", "answer_hint": "Not by widely agreed definitions; it is debated." },
+        { "question": "Name one benchmark idea for general intelligence.", "answer_hint": "ARC-AGI or broad exam-style tests." },
+        { "question": "Why study AGI if it is hypothetical?", "answer_hint": "It shapes strategy, policy and risk planning." }
+      ]
+    },
+    {
+      "id": 7,
+      "tab": "7 ASI",
+      "title": "Stage 7: Artificial Super Intelligence (ASI)",
+      "era": "Speculative / theoretical",
+      "snapshot": {
+        "Definition": "Hypothetical AI that far surpasses the best human minds in virtually every field, including science, creativity and social skills.",
+        "Core idea": "If an AI could improve its own design, progress might accelerate rapidly (\"intelligence explosion\"), producing capabilities beyond human understanding.",
+        "Everyday analogy": "The gap between a human and an ant in intelligence, applied to a hypothetical gap between humans and ASI. (Speculative.)",
+        "Status": "Purely theoretical. No such system exists.",
+        "Difficulty": "Conceptual and philosophical",
+        "Time to learn basics": "3–4 weeks of reading and discussion"
+      },
+      "key_concepts": [
+        { "term": "Intelligence explosion", "plain_meaning": "Self-improving AI rapidly increasing its own capability.", "example": "Idea popularized by I.J. Good" },
+        { "term": "Alignment problem", "plain_meaning": "Making sure advanced AI pursues goals consistent with human values.", "example": "Specifying goals without harmful side effects" },
+        { "term": "Control problem", "plain_meaning": "How to keep very capable systems under meaningful human oversight.", "example": "Shutdown and oversight mechanisms" },
+        { "term": "Existential risk", "plain_meaning": "Risk of outcomes that permanently harm humanity.", "example": "Debated by researchers; views vary widely" },
+        { "term": "Governance", "plain_meaning": "Laws, standards and international cooperation for powerful AI.", "example": "Safety testing and reporting" },
+        { "term": "Interpretability", "plain_meaning": "Understanding what happens inside AI models.", "example": "Active research area at major labs" }
+      ],
+      "real_world_examples": [
+        { "where_used": "Alignment research", "what_it_does": "Labs and academics study how to make AI systems honest and safe", "benefit": "Reduces risk for current and future systems" },
+        { "where_used": "Safety evaluations", "what_it_does": "Testing models for dangerous capabilities before release", "benefit": "Informs deployment decisions" },
+        { "where_used": "International policy talks", "what_it_does": "Summits and standards bodies discussing frontier AI", "benefit": "Builds shared rules" }
+      ],
+      "learning_path": [
+        { "when": "Week 1", "focus": "Core ideas", "activities": "Read an introduction to AI safety; learn the alignment and control problems", "outcome": "Understand the questions" },
+        { "when": "Week 2", "focus": "Key texts", "activities": "Superintelligence (Bostrom) and The Alignment Problem (Brian Christian)", "outcome": "Context and history" },
+        { "when": "Week 3", "focus": "Current research", "activities": "Follow published safety research from frontier labs and BlueDot Impact materials", "outcome": "See practical safety work" },
+        { "when": "Week 4", "focus": "Discussion and policy", "activities": "Join or run a reading group; draft a responsible-AI checklist", "outcome": "Contribute to the conversation" }
+      ],
+      "resources": [
+        { "resource": "Superintelligence (Nick Bostrom)", "type": "Book", "why_it_helps": "Foundational (and contested) argument" },
+        { "resource": "The Alignment Problem (Brian Christian)", "type": "Book", "why_it_helps": "Accessible, grounded in real research" },
+        { "resource": "BlueDot Impact AI Safety Fundamentals", "type": "Free course", "why_it_helps": "Structured introduction to AI safety" },
+        { "resource": "Published research from Anthropic, Google DeepMind, OpenAI", "type": "Papers and blogs", "why_it_helps": "Current safety and interpretability work" },
+        { "resource": "Alignment Forum", "type": "Community site", "why_it_helps": "Technical discussion for the curious" }
+      ],
+      "projects": [
+        { "level": "Beginner", "project": "Glossary and explainer", "how_to_build": "One page explaining alignment for colleagues", "skill_demonstrated": "Clear communication" },
+        { "level": "Intermediate", "project": "Responsible-AI checklist", "how_to_build": "Practical questions to ask before adopting any AI tool", "skill_demonstrated": "Applied governance" },
+        { "level": "Advanced", "project": "Reading-group curriculum", "how_to_build": "Plan a 4-week programme with discussion questions", "skill_demonstrated": "Leadership and facilitation" }
+      ],
+      "skills": [
+        { "skill_area": "AI safety and governance literacy", "how_it_applies": "Valuable for policy, risk, ethics and leadership roles" },
+        { "skill_area": "Ethical reasoning", "how_it_applies": "Weigh benefits and harms in complex decisions" },
+        { "skill_area": "Public understanding", "how_it_applies": "Explain contested topics fairly" }
+      ],
+      "pitfalls": [
+        { "pitfall": "Speculation presented as fact", "why_it_matters": "ASI timelines and risks are uncertain and disputed", "how_to_handle": "Label claims as evidence-based or speculative" },
+        { "pitfall": "Doom or dismissal", "why_it_matters": "Extreme views crowd out balanced analysis", "how_to_handle": "Read multiple credible perspectives" },
+        { "pitfall": "Neglecting present harms", "why_it_matters": "Bias, privacy and misuse matter now", "how_to_handle": "Address current risks alongside long-term ones" }
+      ],
+      "self_check": [
+        { "question": "What is the alignment problem?", "answer_hint": "Ensuring AI goals match human values." },
+        { "question": "Is ASI a current technology?", "answer_hint": "No, it is theoretical." },
+        { "question": "What is an intelligence explosion?", "answer_hint": "Rapid self-improvement leading to far greater capability." },
+        { "question": "Why study it now?", "answer_hint": "Safety research and policy take time and also help current systems." }
+      ]
+    }
+  ],
+  "learning_roadmap": [
+    { "Step": 1, "Focus Area": "AI Literacy & Generative AI Tools", "Suggested Time": "1–2 weeks", "Free / Low-Cost Resources": "Elements of AI; daily use of Claude/ChatGPT; Anthropic prompt guide", "Skill You Gain": "Prompting, critical checking of AI output", "Portfolio Project": "Prompt library for your own work tasks", "Career Use": "Any role: productivity, writing, analysis" },
+    { "Step": 2, "Focus Area": "Data & Spreadsheet Basics", "Suggested Time": "2–3 weeks", "Free / Low-Cost Resources": "Excel/Sheets practice, Kaggle Learn (Pandas, Data Visualization)", "Skill You Gain": "Cleaning, analyzing and visualizing data", "Portfolio Project": "Dashboard from a public dataset", "Career Use": "Analyst, operations, reporting" },
+    { "Step": 3, "Focus Area": "Python Fundamentals", "Suggested Time": "4 weeks", "Free / Low-Cost Resources": "CS50 Python, Kaggle Learn Python", "Skill You Gain": "Basic programming and automation", "Portfolio Project": "Script that automates a repetitive task", "Career Use": "Automation, tech-adjacent roles" },
+    { "Step": 4, "Focus Area": "Machine Learning", "Suggested Time": "6–8 weeks", "Free / Low-Cost Resources": "Andrew Ng ML Specialization, Google ML Crash Course", "Skill You Gain": "Build and evaluate prediction models", "Portfolio Project": "Churn or price prediction model", "Career Use": "Data scientist, ML analyst" },
+    { "Step": 5, "Focus Area": "Deep Learning", "Suggested Time": "6–8 weeks", "Free / Low-Cost Resources": "fast.ai, Karpathy Zero to Hero, DeepLearning.AI", "Skill You Gain": "Neural networks, images, text, audio", "Portfolio Project": "Image or text classifier", "Career Use": "ML engineer, AI specialist" },
+    { "Step": 6, "Focus Area": "LLM Applications & Agents", "Suggested Time": "4–6 weeks", "Free / Low-Cost Resources": "DeepLearning.AI short courses, Hugging Face courses, API docs", "Skill You Gain": "RAG, tool use, building agents", "Portfolio Project": "Document Q&A bot or research agent", "Career Use": "AI product builder, automation lead" },
+    { "Step": 7, "Focus Area": "Responsible AI & Strategy", "Suggested Time": "Ongoing", "Free / Low-Cost Resources": "Stanford AI Index, BlueDot Impact, organization AI policies", "Skill You Gain": "Ethics, risk and governance judgment", "Portfolio Project": "AI-use policy or risk checklist", "Career Use": "Leadership, policy, compliance" }
+  ],
+  "types_by_capability": [
+    { "#": 1, "Type": "Narrow AI (ANI / Weak AI)", "Definition": "AI built to do one specific task well; cannot go beyond it.", "Practical Example": "Google Maps routing; Netflix recommendations; chatbots for customer service.", "Status Today": "Exists everywhere today" },
+    { "#": 2, "Type": "General AI (AGI / Strong AI)", "Definition": "AI with human-like ability to understand, learn and apply knowledge across any domain.", "Practical Example": "A machine that can switch from writing a legal brief to diagnosing illness without retraining.", "Status Today": "Not yet achieved" },
+    { "#": 3, "Type": "Super AI (ASI)", "Definition": "AI that exceeds human intelligence in all areas, including creativity and judgment.", "Practical Example": "Science-fiction style systems that outthink all of humanity.", "Status Today": "Theoretical" }
+  ],
+  "types_by_functionality": [
+    { "#": 1, "Type": "Reactive Machines", "Definition": "Respond only to the current input; no memory of the past.", "Practical Example": "IBM Deep Blue playing chess; a simple spam rule engine.", "Status Today": "Exists" },
+    { "#": 2, "Type": "Limited Memory", "Definition": "Use recent or past data to make decisions; most modern AI falls here.", "Practical Example": "Self-driving cars tracking nearby vehicles; chatbots using conversation history.", "Status Today": "Exists (most current AI)" },
+    { "#": 3, "Type": "Theory of Mind", "Definition": "Would understand human emotions, beliefs and intentions to interact socially.", "Practical Example": "A robot tutor that senses a student is frustrated and adapts its approach.", "Status Today": "Early research" },
+    { "#": 4, "Type": "Self-Aware AI", "Definition": "Would have consciousness and a sense of self.", "Practical Example": "A machine that knows it exists and has its own feelings.", "Status Today": "Hypothetical" }
+  ],
+  "ai_hierarchy": [
+    { "Layer": "Artificial Intelligence", "Meaning": "The broad field of making machines act intelligently.", "Example": "Chess programs, chatbots, robots" },
+    { "Layer": "Machine Learning", "Meaning": "A subset of AI that learns from data.", "Example": "Spam filter that improves over time" },
+    { "Layer": "Deep Learning", "Meaning": "A subset of ML using deep neural networks.", "Example": "Image and speech recognition" },
+    { "Layer": "Generative AI", "Meaning": "A subset of deep learning that creates new content.", "Example": "Writing text, images or code on request" },
+    { "Layer": "Agentic AI", "Meaning": "Generative AI given tools and goals to act on its own.", "Example": "Agent that completes multi-step tasks for you" }
+  ]
+}
