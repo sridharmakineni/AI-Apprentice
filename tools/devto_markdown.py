@@ -20,6 +20,26 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 
 
+def unwrap(text):
+    """Join each paragraph onto one line.
+
+    dev.to renders a single newline as a line break, so prose hard-wrapped at
+    88 characters for the manuscript arrives on its page broken mid-sentence.
+    Headings and rules are already one line; lists and code blocks would need
+    care, and there are none in posts/ today -- add handling before there are.
+    """
+    out = []
+    for block in text.split("\n\n"):
+        block = block.strip("\n")
+        if not block:
+            continue
+        if block.startswith("#") or block.strip() == "---":
+            out.append(block)
+        else:
+            out.append(" ".join(line.strip() for line in block.split("\n")))
+    return "\n\n".join(out) + "\n"
+
+
 def main():
     if len(sys.argv) != 2:
         sys.exit(__doc__)
@@ -35,6 +55,7 @@ def main():
     # dev.to shows the front-matter title as the page heading; a leading H1
     # would be a second one.
     body = re.sub(r"\A#\s+.*?\n+", "", body, count=1)
+    body = unwrap(body)
 
     front = [
         "---",
