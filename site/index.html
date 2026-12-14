@@ -115,15 +115,44 @@ figure img{width:100%;height:auto;display:block;border-radius:3px}
   .cols{grid-template-columns:1fr 15rem;align-items:start}
 }
 
+/* ---- site nav ----------------------------------------------------------- */
+.topbar{border-bottom:1px solid var(--rule);padding:1.1rem 0}
+.topbar .wrap{display:flex;gap:1.5rem;align-items:baseline;flex-wrap:wrap}
+.brand{font-family:var(--sans);font-weight:700;font-size:.78rem;letter-spacing:.24em;
+  color:var(--muted);text-decoration:none}
+.topbar nav{display:flex;gap:1.2rem;margin-left:auto;font-family:var(--sans);font-size:.88rem}
+.topbar nav a{text-decoration:none;color:#C4C9CD}
+.topbar nav a:hover{color:var(--accent)}
+header{padding-top:3rem}
+
+/* ---- the ladder, abbreviated -------------------------------------------- */
+.rungs{list-style:none;padding:0;margin:0 0 1.6rem;display:grid;gap:.45rem}
+.rungs li{display:grid;grid-template-columns:2rem 1fr;gap:.9rem;align-items:baseline;
+  background:var(--ink-2);border-left:3px solid var(--ink-3);border-radius:2px;
+  padding:.7rem 1rem;font-family:var(--sans);font-size:.93rem}
+.rungs li.here{border-left-color:var(--accent);background:#34373a}
+.rungs .n{font-weight:700;color:var(--ink-3)}
+.rungs li.here .n{color:var(--accent)}
+.rungs .tag{color:var(--muted);font-size:.8rem;margin-left:.4rem}
+
 footer{padding:3rem 0 4rem;font-size:.9rem;color:var(--muted)}
 footer p{max-width:62ch}
 </style>
 </head>
 <body>
 
-<header>
+<div class="topbar">
   <div class="wrap">
-    <p class="mark">AI APPRENTICE</p>
+    <a class="brand" href="/">AI APPRENTICE</a>
+    <nav>
+      <a href="/stages/">The seven stages</a>
+      <a href="#book">The book</a>
+    </nav>
+  </div>
+</div>
+
+<header id="book">
+  <div class="wrap">
     <h1>Foundations<span class="stop">.</span></h1>
     <p class="sub">LLMs, Prompts, and Python for Microsoft Developers</p>
     <p class="vol">BOOK I OF THREE</p>
@@ -240,6 +269,36 @@ footer p{max-width:62ch}
     <p>Both are written next. Buy this one and you’ll get a discount code for each as it
     ships — no subscription, nothing to cancel, and nothing charged until a book
     exists.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Where this book sits</h2>
+    <p>AI is seven stages deep, and vendors use all seven words interchangeably.
+    <em>Foundations</em> covers one of them — the one most people in IT actually need.
+    The free guide maps the rest, including what to learn instead where we have
+    nothing to sell you.</p>
+    <ol class="rungs">
+      <li><span class="n">1</span><span>Rule-based systems<span class="tag">overview</span></span></li>
+      <li><span class="n">2</span><span>Machine learning<span class="tag">full guide · free courses</span></span></li>
+      <li><span class="n">3</span><span>Deep learning<span class="tag">full guide · free courses</span></span></li>
+      <li class="here"><span class="n">4</span><span>Generative AI<span class="tag">this book</span></span></li>
+      <li class="here"><span class="n">5</span><span>Agentic AI<span class="tag">Book III</span></span></li>
+      <li><span class="n">6</span><span>AGI<span class="tag">overview</span></span></li>
+      <li><span class="n">7</span><span>ASI<span class="tag">overview</span></span></li>
+    </ol>
+    <p><a href="/stages/">Read the seven stages guide →</a></p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Read something first</h2>
+    <p>Before spending anything, read
+    <a href="https://dev.to/sridharmakineni/five-questions-to-ask-any-ai-vendor-3657">Five
+    questions to ask any AI vendor</a> — a free piece drawn from the book's opening
+    chapter. If the thinking there is useful to you, the book is more of it.</p>
   </div>
 </section>
 

@@ -71,8 +71,16 @@ build step and no framework. `index.html` is written by hand; the images come fr
 same typst sources as the book's cover, so the page and the PDF cannot drift apart.
 
 ```bash
-./tools/build_site.sh        # re-render the images into site/
+./tools/build_site.sh        # re-render the cover images into site/
+python tools/build_stages.py # regenerate the stages pages from the JSON
 ```
+
+`site/stages/` is the seven-stages learning guide, generated from
+`site/data/stages-of-ai.json`. That JSON is the source of truth — edit it, re-run the
+builder, commit the output. Which stages get a full page, and which book belongs to
+which stage, are editorial decisions and live in `tools/build_stages.py` rather than in
+the content. Two of seven stages recommend a book of ours; the rest say plainly that we
+have nothing, which is what makes the other two worth believing.
 
 Deploy it on **Cloudflare Pages**, pointed at this repo with `site/` as the output
 directory. Cloudflare also provides the free email routing for `hello@aiapprentice.io`
