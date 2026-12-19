@@ -60,7 +60,14 @@ Create a new channel), which keeps the channel separable from the login later.
 - **Handle:** `@aiapprenticeio` — checked 19 Dec 2026. `@aiapprentice` is taken by
   someone else; `@ai-apprentice` is free but the hyphen gets lost when people type it
   from memory. `@aiapprenticeio` matches the domain exactly, which is the point.
-- **Banner:** `build/banner-book-1.png` — already 1920 × 1080
+- **Banner:** `build/youtube-banner.png` (2560 × 1440) — **not** the book banner.
+  YouTube crops hard: only a centred 1546 × 423 strip is guaranteed visible, which is
+  what a phone shows, while a TV shows the whole canvas. Everything readable lives
+  inside that strip and the rest is croppable background. Built by
+  `tools/youtube_banner.typ`.
+
+  The book's banner would also say the wrong thing here — *Foundations, Book I of
+  three* makes the channel look like it is about one book rather than the subject.
 - **Avatar:** `build/thumb-book-1.png` — already square
 - **Description:**
 
