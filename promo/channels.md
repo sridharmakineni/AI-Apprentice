@@ -63,7 +63,7 @@ Create a new channel), which keeps the channel separable from the login later.
 - **Banner:** `build/youtube-banner.png` (2560 × 1440) — **not** the book banner.
   YouTube crops hard: only a centred 1546 × 423 strip is guaranteed visible, which is
   what a phone shows, while a TV shows the whole canvas. Everything readable lives
-  inside that strip and the rest is croppable background. Built by
+  inside that strip and the rest is background that can be cropped away. Built by
   `tools/youtube_banner.typ`.
 
   The book's banner would also say the wrong thing here — *Foundations, Book I of

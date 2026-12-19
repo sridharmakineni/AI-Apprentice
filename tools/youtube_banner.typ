@@ -29,7 +29,7 @@
 #let safe-x = 5.07cm
 #let safe-y = 5.085cm
 
-// ---- background: the ladder, far enough out to be croppable ---------------
+// ---- background: the ladder, far enough out to be cropped away ---------------
 #place(top + left, dx: 1.1cm, dy: 1.3cm)[
   #let bar(w, tint) = box(width: w, height: 0.52cm, fill: tint, radius: 1pt)
   #stack(
