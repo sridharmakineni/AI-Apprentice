@@ -8,9 +8,26 @@ thing in the same design. Regenerate them with:
 typst compile --format png --ppi 254 tools/carousel.typ "build/frames/slide-{0p}.png"
 ```
 
-Nothing here needs Photoshop. Photoshop can animate a timeline but it is the wrong
-tool — if you have full Creative Cloud use **Adobe Express**; if you only have
-Photoshop single-app, **Canva's** free tier does this faster.
+## Which app
+
+The account is **Creative Cloud Pro**, so all of these are available. Photoshop is
+the wrong one — it can animate a timeline but it fights you past a few frames.
+
+| App | Use it when | Time |
+|---|---|---|
+| **Adobe Express** | You want it done today. Import the ten PNGs, set durations, record straight into it, export sized for LinkedIn. | 30–45 min |
+| **Premiere Pro** | You want captions done properly. Its speech-to-text transcribes your voiceover and generates captions you can style — worth it, since most LinkedIn video is watched muted. | 1–2 hours |
+| **After Effects** | Only if you want the ladder building rung by rung on slide 3. It looks good and it is not worth the day it will take. | Don't, yet |
+
+**Start in Express.** If the video does anything at all, redo it in Premiere with
+real captions. If it does nothing, you have lost forty minutes rather than a
+weekend.
+
+**Do not use Firefly or any generative imagery in this.** The plan includes credits
+and the temptation is real, but the argument of this material is that most AI
+content is noise dressed as substance. Illustrating it with generated stock images
+would be the exact thing it criticises, and the audience you want is the audience
+most likely to notice.
 
 ## What to expect from it
 
@@ -95,7 +112,8 @@ course, because for those stages that's the honest answer.
 
 ## If you'd rather not record audio
 
-Captions over the slides work and take twenty minutes. Use the script above as the
+Captions over the slides work and take twenty minutes. In Express, type them per
+slide; in Premiere, use Text > Captions and transcribe. Use the script above as the
 caption text, one or two lines per slide, and set each slide to the timing in the
 table. Most people watch LinkedIn video muted anyway — which is the real argument
 for captions whether or not you record a voiceover.
