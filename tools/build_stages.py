@@ -23,6 +23,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "site" / "data" / "stages-of-ai.json"
 OUT = ROOT / "site" / "stages"
 
+SITE = "https://aiapprentice.io"
 GUMROAD = "https://unoquest66.gumroad.com/l/ai-apprentice-foundations"
 
 # Stages that earn a page of their own. 1 is history, 6 and 7 do not exist yet;
@@ -79,9 +80,10 @@ def slugify(s):
     return re.sub(r"[^a-z0-9]+", "-", str(s).lower()).strip("-")
 
 
-def shell(title, description, body, depth=1, canonical=""):
+def shell(title, description, body, depth=1, canonical="", share_image=""):
     """Page chrome. depth is how many levels below site root the file sits."""
     up = "../" * depth
+    share_image = share_image or f"{SITE}/banner.png"
     return f"""<!DOCTYPE html>
 <html lang="en-CA">
 <head>
@@ -92,6 +94,11 @@ def shell(title, description, body, depth=1, canonical=""):
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:type" content="article">
+<meta property="og:site_name" content="AI Apprentice">
+{f'<meta property="og:url" content="{esc(canonical)}">' if canonical else ''}
+<meta property="og:image" content="{esc(share_image)}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{esc(share_image)}">
 {f'<link rel="canonical" href="{esc(canonical)}">' if canonical else ''}
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2326292B'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23F0B323'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="{up}style.css">

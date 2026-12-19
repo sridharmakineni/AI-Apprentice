@@ -1,0 +1,20 @@
+# AI Apprentice — aiapprentice.io
+#
+# Everything here is meant to be read and indexed. The seven-stages guide is
+# free and the point of it is to be found.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://aiapprentice.io/sitemap.xml
+
+# Content signals, as served by Cloudflare's default. Retained deliberately:
+# removing them would change the terms this site states for AI crawlers.
+#
+# (a)  If a content-signal = yes, you may collect content for the corresponding
+#      use. (b) If a content-signal = no, you may not. (c) If the operator does
+#      not include a signal, they neither grant nor restrict permission.
+#
+# Content-Signal: search=yes, ai-train=no
+User-agent: *
+Content-Signal: search=yes, ai-train=no
