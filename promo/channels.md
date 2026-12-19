@@ -70,7 +70,11 @@ Create a new channel), which keeps the channel separable from the login later.
 
   The book's banner would also say the wrong thing here — *Foundations, Book I of
   three* makes the channel look like it is about one book rather than the subject.
-- **Avatar:** `build/thumb-book-1.png` — already square
+- **Avatar:** `build/avatar.png` (800 × 800) — **not** the book thumbnail. YouTube
+  shows the avatar at roughly 48 px beside comments and in search, where three lines
+  of book text become a grey smear. The mark is `AI.` — the same amber full stop that
+  ends *Foundations.* on the cover and serves as the site's favicon, so the channel
+  ties to everything else without naming one book. Built by `tools/avatar.typ`.
 - **Description:**
 
   > Plain explanations of AI for people who work in IT rather than research. What
