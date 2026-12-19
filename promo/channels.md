@@ -14,7 +14,7 @@ it here rather than in your head.
 | **dev.to** | `sridharmakineni` | one article | via GitHub |
 | **Leanpub** | mirror repo | private, dormant | — |
 | **Google** | `aiapprentice.io@gmail.com` | the YouTube channel | recovery → outlook |
-| **YouTube** | `AI Apprentice` / `@aiapprenticeio` | videos | via the Google account |
+| **YouTube** | [youtube.com/@AIApprenticeio](https://www.youtube.com/@AIApprenticeio) | videos | via the Google account |
 
 **Everything commercial sits on the personal outlook address, deliberately.** It is
 not tied to an employer, so payouts and the buyer list survive a change of job. Keep
@@ -59,7 +59,10 @@ Create a new channel), which keeps the channel separable from the login later.
 ### The channel
 
 - **Name:** `AI Apprentice`
-- **Handle:** `@aiapprenticeio` — checked 19 Dec 2026. `@aiapprentice` is taken by
+- **Handle:** `@AIApprenticeio` — live since 19 Dec 2026. Handles are
+  case-insensitive, so `@aiapprenticeio` reaches the same channel and the capitals
+  are cosmetic. Changing one puts a 14-day hold on the old handle, which is not
+  worth spending on letter case. Originally checked 19 Dec: `@aiapprentice` is taken by
   someone else; `@ai-apprentice` is free but the hyphen gets lost when people type it
   from memory. `@aiapprenticeio` matches the domain exactly, which is the point.
 - **Banner:** `build/youtube-banner.png` (2560 × 1440) — **not** the book banner.
