@@ -256,7 +256,7 @@
       #linebreak()
       #v(3pt)
       #text(size: 11.5pt, fill: dim)[
-        No signup. Five of the seven stages recommend somebody else's course.
+        No sign-up. Five of the seven stages recommend somebody else's course.
       ]
     ]
   ]

@@ -114,7 +114,7 @@ Body:
 > So I wrote the thing I wanted: seven stages, what each actually is, how long it
 > takes, which free courses are worth it, what to build, and what goes wrong.
 >
-> It's free and there's no signup. Five of the seven stages point at somebody else's
+> It's free and there's no sign-up. Five of the seven stages point at somebody else's
 > course because for those stages that's the honest answer.
 >
 > aiapprentice.io/stages
