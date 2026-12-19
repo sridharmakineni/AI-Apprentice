@@ -4,6 +4,7 @@
   "words": [
     "agentic",
     "aiapprentice",
+    "aiapprenticeio",
     "Andrej",
     "Anthropic",
     "argparse",
@@ -32,8 +33,8 @@
     "embeddings",
     "endgroup",
     "Entra",
-    "EPUB",
     "epub",
+    "EPUB",
     "explainability",
     "extraheader",
     "FAISS",
@@ -104,13 +105,14 @@
     "typst",
     "underfitting",
     "ungated",
+    "unoquest",
     "urlset",
     "UTORid",
     "venv",
     "wekyb",
     "Wiarton",
-    "Winget",
     "winget",
+    "Winget",
     "wordcount"
   ],
   "ignorePaths": [
