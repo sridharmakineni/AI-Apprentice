@@ -61,15 +61,15 @@ stages somebody else's course is the honest answer.
 
 CHAPTERS
 0:00 Seven stages of AI
-0:05 One word, seventy years of machines
-0:15 The ladder
-0:30 Stage 1 and 2 — automation vs machine learning
-0:42 Stage 3 — deep learning
-0:50 Stage 4 — generative AI, and why it invents things
-1:03 Stage 5 — agents
-1:15 Stages 6 and 7 — AGI and ASI
-1:23 Where to actually start
-1:33 The guide
+0:08 One word, seventy years of machines
+0:29 The ladder
+0:42 Stages 1 and 2 — automation vs machine learning
+1:04 Stage 3 — deep learning
+1:16 Stage 4 — generative AI, and why it invents things
+1:40 Stage 5 — agents
+2:01 Stages 6 and 7 — AGI and ASI
+2:16 Where to actually start
+2:30 The guide
 
 ABOUT
 I'm Sridhar Makineni. I work in IT and write AI Apprentice, a three-book series
@@ -83,8 +83,9 @@ automatically if the first is `0:00` and there are at least three — and chapte
 measurably improve retention, because people can skip to the part they came for
 instead of leaving.
 
-Adjust the times to your actual edit before uploading. Wrong timestamps are worse
-than none.
+These are computed from the script's word counts at the SSML's rate, for a total of
+about 2:48. **Check them against your actual export and adjust.** Wrong timestamps
+are worse than none — they send people to the wrong part and they leave.
 
 ---
 

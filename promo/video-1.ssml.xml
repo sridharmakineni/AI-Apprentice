@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Video 1 narration — Azure AI Speech, ready to paste into Speech Studio.
+
+  https://speech.microsoft.com → Audio Content Creation → new file → paste this.
+  Export as WAV, drop it into Adobe Express under the ten frames.
+
+  Why SSML rather than plain text: text-to-speech reads "AI" as the word "eye"
+  or "ay" about as often as it spells it out, and "AGI" and the domain are worse.
+  say-as interpret-as="characters" forces the letters. The breaks are set to the
+  per-slide timings in video.md so the audio lands on the frame changes.
+
+  Voice: en-CA-LiamNeural. Canadian, which matches the site's en-CA and the
+  book's setting. en-CA-ClaraNeural is the female equivalent; en-GB-RyanNeural
+  is a good alternative if the Canadian voices sound wrong to you.
+
+  Whichever you choose, keep it for every video. People notice a narrator
+  changing far more than they notice which narrator it was.
+-->
+<speak version="1.0"
+       xmlns="http://www.w3.org/2001/10/synthesis"
+       xml:lang="en-CA">
+  <voice name="en-CA-LiamNeural">
+    <prosody rate="-4%">
+
+      <!-- 1 · title · 5s -->
+      Seven stages of <say-as interpret-as="characters">AI</say-as>.
+      <break time="400ms"/>
+      Vendors use all seven words interchangeably. Here's what each one actually
+      means.
+      <break time="900ms"/>
+
+      <!-- 2 · one word, seventy years · 10s -->
+      The problem isn't that <say-as interpret-as="characters">AI</say-as> is
+      complicated. It's that one word covers seventy years of different machines.
+      <break time="350ms"/>
+      A nineteen eighty-five chess engine, a spam filter, face unlock, and
+      something that writes a cover letter are all called
+      <say-as interpret-as="characters">AI</say-as>.
+      <break time="350ms"/>
+      So asking "is it <say-as interpret-as="characters">AI</say-as>?" settles
+      nothing.
+      <break time="900ms"/>
+
+      <!-- 3 · the ladder · 15s, hold it -->
+      These seven stages do.
+      <break time="450ms"/>
+      One through three already run your bank and your phone. Four and five are the
+      ones people mean today. Six and seven don't exist.
+      <break time="1200ms"/>
+
+      <!-- 4 · automation vs machine learning · 12s -->
+      Here's the line that matters at work.
+      <break time="300ms"/>
+      Automation follows rules a person wrote. Machine learning derives the rules
+      from data.
+      <break time="400ms"/>
+      A flow routing expense claims over five thousand dollars is automation.
+      Somebody chose that number and typed it in.
+      <break time="350ms"/>
+      Both are useful. Only one justifies the price difference.
+      <break time="900ms"/>
+
+      <!-- 5 · deep learning · 8s -->
+      Deep learning is machine learning with many layers, and the depth is the
+      point. It's why computers can finally handle messy input. Images, audio,
+      speech.
+      <break time="900ms"/>
+
+      <!-- 6 · generative AI · 13s -->
+      Generative <say-as interpret-as="characters">AI</say-as> is the one you mean.
+      A language model predicts the next chunk of text, given everything before it.
+      That's the whole mechanism.
+      <break time="400ms"/>
+      Which also explains the failures. It's optimising for plausible, not for true.
+      <break time="300ms"/>
+      So when it invents a policy that doesn't exist, it's working exactly as
+      designed. There's no patch coming.
+      <break time="900ms"/>
+
+      <!-- 7 · agents · 12s -->
+      An agent adds a loop. It reasons about a goal, uses a tool, looks at what
+      happened, and decides what to do next.
+      <break time="350ms"/>
+      A chatbot answers and stops.
+      <break time="400ms"/>
+      So the question is never "is it an agent?" It's what can it actually do, and
+      where is the human?
+      <break time="900ms"/>
+
+      <!-- 8 · AGI and ASI · 8s -->
+      Stages six and seven are <say-as interpret-as="characters">AGI</say-as> and
+      superintelligence. Neither exists.
+      <break time="350ms"/>
+      Both are worth reading about and neither is worth planning around. If a
+      vendor's pitch depends on either, that tells you something.
+      <break time="900ms"/>
+
+      <!-- 9 · where to start · 10s -->
+      Where to start? Not at stage one and not at stage seven.
+      <break time="300ms"/>
+      Start at stage four. It's the one you can use this week, and the only one that
+      needs no maths.
+      <break time="900ms"/>
+
+      <!-- 10 · the guide · 7s -->
+      The full guide is free at
+      <say-as interpret-as="characters">AI</say-as> apprentice dot
+      <say-as interpret-as="characters">io</say-as> slash stages.
+      <break time="300ms"/>
+      Every stage, how to learn it, which courses are worth your time.
+      <break time="300ms"/>
+      Five of the seven recommend somebody else's course, because for those stages
+      that's the honest answer.
+
+    </prosody>
+  </voice>
+</speak>

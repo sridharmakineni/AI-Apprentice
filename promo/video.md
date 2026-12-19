@@ -50,25 +50,38 @@ does not buy technical books.
 
 ## Timing
 
-Ninety seconds total. Short enough for LinkedIn's autoplay window, long enough to
-land the argument.
+**About two minutes fifty.** An earlier draft of this file said ninety seconds; that
+was a guess and it was wrong — the script is 371 words, which does not fit in ninety
+seconds at any sane pace. The figures below are derived from the actual word counts
+at 150 words per minute with the SSML's -4% rate.
 
-| Slide | Seconds | On screen |
-|---|---|---|
-| 1 | 5 | Title |
-| 2 | 10 | Seventy years, one word |
-| 3 | 15 | The ladder — hold it, this is the slide people screenshot |
-| 4 | 12 | Automation vs machine learning |
-| 5 | 8 | Deep learning |
-| 6 | 13 | Generative AI — the mechanism and why it invents things |
-| 7 | 12 | Agents — the loop, and where the human is |
-| 8 | 8 | AGI and ASI do not exist yet |
-| 9 | 10 | Where to start |
-| 10 | 7 | The guide is free |
+Two forty-eight is fine for YouTube and arguably better than ninety seconds: longer
+watch time, more room for search to find a phrase. It is on the long side for
+LinkedIn native video, so if you post it there too, consider cutting slides 5 and 8.
+
+| Slide | Seconds | Starts at | On screen |
+|---|---|---|---|
+| 1 | 8 | 0:00 | Title |
+| 2 | 21 | 0:08 | Seventy years, one word |
+| 3 | 13 | 0:29 | The ladder — the slide people screenshot |
+| 4 | 22 | 0:42 | Automation vs machine learning |
+| 5 | 11 | 1:04 | Deep learning |
+| 6 | 24 | 1:16 | Generative AI — the mechanism, and why it invents things |
+| 7 | 22 | 1:40 | Agents — the loop, and where the human is |
+| 8 | 15 | 2:01 | AGI and ASI do not exist yet |
+| 9 | 14 | 2:16 | Where to start |
+| 10 | 17 | 2:30 | The guide is free |
+
+If you use the SSML in [video-1.ssml.xml](video-1.ssml.xml), the breaks already sit
+at the slide changes — line each frame up to the pause and it will fit.
 
 ## Script
 
 Read it at a normal speaking pace. Do not perform it.
+
+**For Azure AI Speech, use [video-1.ssml.xml](video-1.ssml.xml) instead of this.**
+It is the same words with the acronyms guarded — plain text-to-speech reads "AI" as
+a word about as often as it spells it out, and "AGI" and the domain are worse.
 
 **1.** Seven stages of AI. Vendors use all seven words interchangeably — here's what
 each one actually means.

@@ -33,8 +33,8 @@
     "embeddings",
     "endgroup",
     "Entra",
-    "epub",
     "EPUB",
+    "epub",
     "explainability",
     "extraheader",
     "FAISS",
@@ -90,6 +90,8 @@
     "Segoe",
     "Sridhar",
     "sridharmakineni",
+    "SSML",
+    "ssml",
     "standfirst",
     "Streamlit",
     "strikethrough",
@@ -111,8 +113,8 @@
     "venv",
     "wekyb",
     "Wiarton",
-    "winget",
     "Winget",
+    "winget",
     "wordcount"
   ],
   "ignorePaths": [
