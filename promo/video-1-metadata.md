@@ -13,7 +13,7 @@ that answers a question people type is worth something for years.
 
 Use this one:
 
-```
+```text
 The 7 Stages of AI, Explained for IT Professionals
 ```
 
@@ -26,7 +26,7 @@ don't.
 
 Alternatives, if the first underperforms and you re-upload later:
 
-```
+```text
 AI vs Machine Learning vs Deep Learning vs Agents — The 7 Stages, Explained
 What Is Agentic AI? The 7 Stages of AI in 90 Seconds
 ```
