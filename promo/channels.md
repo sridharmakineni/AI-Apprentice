@@ -13,6 +13,8 @@ it here rather than in your head.
 | **GitHub** | `sridharmakineni` | the repo, the book's source | noreply alias |
 | **dev.to** | `sridharmakineni` | one article | via GitHub |
 | **Leanpub** | mirror repo | private, dormant | — |
+| **Google** | `aiapprentice.io@gmail.com` | the YouTube channel | recovery → outlook |
+| **YouTube** | `AI Apprentice` / `@aiapprenticeio` | videos | via the Google account |
 
 **Everything commercial sits on the personal outlook address, deliberately.** It is
 not tied to an employer, so payouts and the buyer list survive a change of job. Keep
@@ -47,8 +49,8 @@ know. A faceless brand account makes that worse, not better.
 YouTube needs a Google account. Do **not** use your U of T one — the channel would
 belong to an employer-managed identity and you would lose it with the job.
 
-Create a Google account for the venture — `aiapprentice@gmail.com` or a variant —
-and set its recovery address to the outlook one, so it sits with everything else
+Created 19 Dec 2026 as `aiapprentice.io@gmail.com`. Set its recovery address to the
+outlook one, so it sits with everything else
 commercial. A channel is an asset you keep for years; recovery mattering more than
 convenience is the reason not to improvise here. Then create the channel as a
 **brand account** inside it (YouTube → Settings → Add or manage your channels →
