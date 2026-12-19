@@ -9,12 +9,17 @@ once, at the end, as what the author does.
 
 **Who posts as whom, the account inventory and the cadence are in
 [channels.md](channels.md).** Read that once before posting anything.
+Video scripts and timings: [video.md](video.md). Video 1's title, description and
+tags, ready to paste: [video-1-metadata.md](video-1-metadata.md).
 
 ## Assets
 
 | File | Where |
 |---|---|
 | `build/seven-stages-carousel.pdf` | LinkedIn document post — 10 slides |
+| `build/frames/slide-01…10.png` | Video frames, 1920 × 1080 |
+| `build/video-1-thumb.png` | YouTube thumbnail for video 1 |
+| `build/youtube-banner.png` · `build/avatar.png` | Channel branding |
 | `build/banner-book-1.png` | Link previews (already in the site's OG tags) |
 | `https://aiapprentice.io/stages/` | The free guide — the thing being shared |
 | `https://dev.to/sridharmakineni/five-questions-to-ask-any-ai-vendor-3657` | The free article |
