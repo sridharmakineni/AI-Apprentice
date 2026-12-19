@@ -47,15 +47,19 @@ know. A faceless brand account makes that worse, not better.
 YouTube needs a Google account. Do **not** use your U of T one — the channel would
 belong to an employer-managed identity and you would lose it with the job.
 
-Create a Google account for the venture and set its recovery address to the outlook
-one, so it sits with everything else commercial. Then create the channel as a
+Create a Google account for the venture — `aiapprentice@gmail.com` or a variant —
+and set its recovery address to the outlook one, so it sits with everything else
+commercial. A channel is an asset you keep for years; recovery mattering more than
+convenience is the reason not to improvise here. Then create the channel as a
 **brand account** inside it (YouTube → Settings → Add or manage your channels →
 Create a new channel), which keeps the channel separable from the login later.
 
 ### The channel
 
 - **Name:** `AI Apprentice`
-- **Handle:** `@aiapprentice` if free, otherwise `@aiapprenticeio`
+- **Handle:** `@aiapprenticeio` — checked 19 Dec 2026. `@aiapprentice` is taken by
+  someone else; `@ai-apprentice` is free but the hyphen gets lost when people type it
+  from memory. `@aiapprenticeio` matches the domain exactly, which is the point.
 - **Banner:** `build/banner-book-1.png` — already 1920 × 1080
 - **Avatar:** `build/thumb-book-1.png` — already square
 - **Description:**
