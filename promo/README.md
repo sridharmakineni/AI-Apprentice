@@ -7,6 +7,9 @@ audience, so the same material is reshaped rather than reused.
 book. Nobody shares an advert, and most communities ban them. The book is mentioned
 once, at the end, as what the author does.
 
+**Who posts as whom, the account inventory and the cadence are in
+[channels.md](channels.md).** Read that once before posting anything.
+
 ## Assets
 
 | File | Where |
