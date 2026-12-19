@@ -109,7 +109,7 @@ llm explained, ai for it professionals, learn ai, ai roadmap
 | Thumbnail | `build/video-1-thumb.png` |
 | Playlist | Create **The Seven Stages of AI** — later videos go in it |
 | Audience | **Not made for kids** |
-| Altered content | **No** — no synthetic voice or generated imagery |
+| Altered content | **Yes**, if the narration is synthesised — see below |
 | Language | English (Canada) |
 | Category | Science & Technology |
 | Comments | On, sorted by newest |
@@ -117,6 +117,13 @@ llm explained, ai for it professionals, learn ai, ai roadmap
 
 **"Made for kids" is a legal declaration, not a preference.** Getting it wrong has
 consequences; this is plainly not children's content.
+
+**On the altered-content box.** YouTube requires disclosure when synthetic media
+could make a viewer think something real happened — a narrator's voice over slides
+is not really that, and plenty of channels leave it unticked. Tick it anyway. It
+costs nothing, nobody has ever clicked away because a video was honest about its
+narration, and this is a channel whose entire argument is that you should be able
+to tell what you are looking at.
 
 ---
 

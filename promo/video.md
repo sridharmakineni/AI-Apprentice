@@ -110,6 +110,29 @@ depends on either, that tells you something.
 it, which courses are worth your time. Five of the seven recommend somebody else's
 course, because for those stages that's the honest answer.
 
+## Narration: your voice or synthesised
+
+Your own voice is better for this channel, and the reason is not sentimental. The
+site has no author on it anywhere, and "who is this person and why would they know"
+is the question a stranger is actually asking. A voice answers it. A synthetic one
+does not, and on a channel arguing that most AI output is noise dressed as
+substance, a synthesised narrator is a small contradiction people notice.
+
+That said, a video that exists beats a better one that does not. If recording is
+what stops this being made, synthesise it.
+
+| Engine | Why | Cost |
+|---|---|---|
+| **Azure AI Speech** | Neural voices, and it is the stack the book teaches — you can say so in the description, which turns the choice into a demonstration | Free tier covers this easily |
+| **ElevenLabs** | Best quality available | Free tier, then paid |
+| **Adobe Express** | Built in, zero setup | Included |
+
+Whichever you use, **tick the altered-content box on upload**. See
+[video-1-metadata.md](video-1-metadata.md).
+
+Pick one voice and keep it for every video. Listeners notice a narrator changing far
+more than they notice which narrator it was.
+
 ## If you'd rather not record audio
 
 Captions over the slides work and take twenty minutes. In Express, type them per
