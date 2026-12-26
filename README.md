@@ -21,7 +21,7 @@ days or fifteen; nothing downstream cares.
 
 | Book | Weeks | Title | Price |
 |---|---|---|---|
-| I | 1–4 | Foundations — LLMs, Prompts, and Python for Microsoft Developers | $21.50 ($15 to 1 Jan) |
+| I | 1–4 | Foundations — LLMs, Prompts, and Python for Microsoft Developers | $21.50 ($15 to 31 Jan) |
 | II | 5–8 | Building AI Applications — Chatbots, Vector Search, and RAG on Azure | $29 |
 | III | 9–16 | Agents in Production — Tool Calling, MCP, LangGraph, and Azure AI Foundry | $39 |
 
@@ -88,8 +88,9 @@ and the HTTPS certificate the domain currently lacks — one nameserver move at 
 covers all three. Until the page is live, aiapprentice.io 302s to the Gumroad product.
 
 The price appears in `site/index.html` in one place, marked with a comment. It has to
-change on 1 January 2027 along with the Gumroad `LAUNCH` code, which expires at
-00:00 that day — so 31 December is the last day it works.
+change on 1 February 2027 along with the Gumroad `LAUNCH` code, which expires at
+00:00 that day — so 31 January is the last day it works. Extended from 1 January on
+25 December, because the promotion had not yet been promoted anywhere.
 
 Listing copy and the pre-publish checklist live in
 [books/book-1-foundations/listing.md](books/book-1-foundations/listing.md). The cover is
