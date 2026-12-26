@@ -96,7 +96,7 @@ subscription, nothing to cancel, and nothing charged until a book exists.
 | List price | **$21.50 USD** |
 | Launch price | **$15.00 USD** |
 | Discount code | `LAUNCH` — **$6.50 off**, not 30% |
-| Runs until | **end of 31 January 2027** |
+| Runs until | **end of 31 December 2026** |
 
 Use a **fixed $6.50 amount, not a percentage**: 30% of $21.50 is $15.05, and a price
 ending in 05 looks like an accident. Set the expiry inside Gumroad rather than relying
@@ -165,10 +165,14 @@ list attached to it.
 2. **Upload** `build/AI-Apprentice-Foundations.pdf` and `build/cover-book-1.png`.
 3. **Set the price to $21.50.**
 4. **Create the `LAUNCH` offer code** at 58% off, and set its expiry to
-   **1 February 2027 at 00:00 inside Gumroad** — not in a calendar reminder. Note
-   that an end date of 1 February means the code dies as that day *begins*, so 31
-   January is the last day it works; the copy says "through 31 January" to match. The
-   discount has to stop by itself.
+   **1 January 2027 at 00:00 inside Gumroad** — not in a calendar reminder. Note that
+   an end date of 1 January means the code dies as that day *begins*, so 31 December is
+   the last day it works; the copy says "through 31 December" to match. The discount has
+   to stop by itself.
+
+   **If you extend it, change Gumroad before changing any copy.** On 25 Dec the copy
+   was moved to 31 January while the code still said 1 January, which would have had
+   the site advertising $15 and the checkout charging $21.50 for a month.
 5. **Turn on buyer-email stamping** if you want it; it deters casual sharing far more than
    the copyright notice does.
 6. **Publish**, and copy the product URL.
