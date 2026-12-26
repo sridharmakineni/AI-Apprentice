@@ -11,6 +11,11 @@ dist/
 *.epub
 *.pdf
 *.mobi
+
+# ...but anything under site/ is published by definition, so it has to be
+# committed. Without this the free sample was silently never deployed: the home
+# page linked it, the build succeeded, and the link 404'd.
+!site/**/*.pdf
 .DS_Store
 Thumbs.db
 .vscode/
