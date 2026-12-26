@@ -5,7 +5,7 @@ subtitle: "Chatbots, Vector Search, and RAG on Azure"
 series: AI Apprentice
 weeks: [5, 6, 7, 8]
 price_usd: 29
-status: outlined
+status: outlined   # see outline.md — chapters not written yet
 leanpub_slug: ai-apprentice-applications
 site: https://aiapprentice.io
 leanpub_repo: sridharmakineni/ai-apprentice-applications
