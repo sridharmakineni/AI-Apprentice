@@ -74,7 +74,7 @@ same typst sources as the book's cover, so the page and the PDF cannot drift apa
 ./tools/build_site.sh        # re-render the cover images into site/
 python tools/build_stages.py # regenerate the stages pages from the JSON
 python tools/build_sitemap.py # rewrite sitemap.xml and robots.txt from site/
-./tools/build_sample.sh      # the free sample, from the built book
+python tools/build_sample.py # the free sample, from the built book
 ```
 
 `site/AI-Apprentice-Foundations-sample.pdf` is the first ten pages of the real PDF
